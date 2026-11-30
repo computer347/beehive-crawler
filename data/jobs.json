@@ -4090,7 +4090,7 @@
   "id": "4abdcf409ba10748",
   "content_hash": "8457996cb789560d",
   "first_seen": "2026-10-23T08:56:01+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "a95ce12d79fb4275": {
@@ -4654,7 +4654,7 @@
   "id": "eb89c946085ac4c6",
   "content_hash": "4934a25d4968bec4",
   "first_seen": "2026-10-30T10:33:50+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "fc2fd0909073dd88": {
@@ -4700,7 +4700,7 @@
   "id": "fc2fd0909073dd88",
   "content_hash": "7a59b087497ccd1e",
   "first_seen": "2026-10-31T10:02:03+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "23fe38f659311b9d": {
@@ -4783,7 +4783,7 @@
   "id": "b7b7e83811bd9251",
   "content_hash": "f3da8d89eed4020c",
   "first_seen": "2026-11-02T11:49:32+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "8134c83ba1d67ea7": {
@@ -4862,7 +4862,7 @@
   "id": "bc568d7d093379ea",
   "content_hash": "98e42f524c9c4b25",
   "first_seen": "2026-11-03T11:28:02+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "ffe2c2c0478a0b1d": {
@@ -5428,7 +5428,7 @@
   "id": "8a31d954d7104b5d",
   "content_hash": "6b5e69eb5d223bb0",
   "first_seen": "2026-11-07T10:47:11+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "fab3144eb31f4147": {
@@ -5467,7 +5467,7 @@
   "id": "fab3144eb31f4147",
   "content_hash": "3fc6a5ba4f05c583",
   "first_seen": "2026-11-07T10:47:11+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "453b92707c1ce553": {
@@ -5511,7 +5511,7 @@
   "id": "453b92707c1ce553",
   "content_hash": "518aa941ac5e4e5d",
   "first_seen": "2026-11-09T12:19:08+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "6d98ce56bedf8ed1": {
@@ -5552,7 +5552,7 @@
   "id": "6d98ce56bedf8ed1",
   "content_hash": "7bc546d99a38142f",
   "first_seen": "2026-11-09T12:19:08+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "5d99e6ba89f83f4f": {
@@ -5587,7 +5587,7 @@
   "id": "5d99e6ba89f83f4f",
   "content_hash": "e123494f52fd7ec1",
   "first_seen": "2026-11-10T11:56:51+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "73dd0e98be16d9fa": {
@@ -5622,7 +5622,7 @@
   "id": "73dd0e98be16d9fa",
   "content_hash": "d62359fc2196b435",
   "first_seen": "2026-11-10T11:56:51+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "0aaf9f75abb5c53c": {
@@ -5657,7 +5657,7 @@
   "id": "0aaf9f75abb5c53c",
   "content_hash": "2e4a9eac97325a66",
   "first_seen": "2026-11-11T11:33:50+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "e16c08d2abf084f0": {
@@ -5810,7 +5810,7 @@
   "id": "5d96c3a60f8b8264",
   "content_hash": "875efa33fee802a1",
   "first_seen": "2026-11-11T11:33:50+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "ce32a09ecffbd3ba": {
@@ -5894,7 +5894,7 @@
   "id": "d0abdf58c186ff21",
   "content_hash": "295952901dfbf969",
   "first_seen": "2026-11-13T11:42:30+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "b4ab5f10559e385d": {
@@ -5932,7 +5932,7 @@
   "id": "b4ab5f10559e385d",
   "content_hash": "756b90579fe7bbcc",
   "first_seen": "2026-11-13T11:42:30+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "6b3fee58de6af4ed": {
@@ -5968,7 +5968,7 @@
   "id": "6b3fee58de6af4ed",
   "content_hash": "7ec3f1221a751bb4",
   "first_seen": "2026-11-13T11:42:30+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "5e4a3fb7a8f10d4f": {
@@ -6007,7 +6007,7 @@
   "id": "5e4a3fb7a8f10d4f",
   "content_hash": "ddcefd77ed5e0c2f",
   "first_seen": "2026-11-14T11:05:12+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "1ac3b7d39223c017": {
@@ -6044,7 +6044,7 @@
   "id": "1ac3b7d39223c017",
   "content_hash": "4d48383a7a75bc88",
   "first_seen": "2026-11-14T11:05:12+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "756113be98a4e706": {
@@ -6083,7 +6083,7 @@
   "id": "756113be98a4e706",
   "content_hash": "c8ae5f5d4d5a7ebc",
   "first_seen": "2026-11-14T11:05:12+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "7292a3808c5834fb": {
@@ -6165,7 +6165,7 @@
   "id": "fd913ed6d7b97824",
   "content_hash": "cdc1b802b2eaaa5f",
   "first_seen": "2026-11-17T12:37:22+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "924abc7b9786b07c": {
@@ -6201,7 +6201,7 @@
   "id": "924abc7b9786b07c",
   "content_hash": "b87df2f818fa1ad8",
   "first_seen": "2026-11-17T12:37:22+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "d6621e5606af3813": {
@@ -6239,7 +6239,7 @@
   "id": "d6621e5606af3813",
   "content_hash": "c505539abaf379c7",
   "first_seen": "2026-11-17T12:37:22+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "5f91f1e5424be53c": {
@@ -6279,7 +6279,7 @@
   "id": "5f91f1e5424be53c",
   "content_hash": "8e1d38c9f38ee431",
   "first_seen": "2026-11-17T12:37:22+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "af0d1de536c28f65": {
@@ -6316,7 +6316,7 @@
   "id": "af0d1de536c28f65",
   "content_hash": "39878149b601757f",
   "first_seen": "2026-11-17T12:37:22+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "7057b5be04c55130": {
@@ -6353,7 +6353,7 @@
   "id": "7057b5be04c55130",
   "content_hash": "d1db219ad6c6422e",
   "first_seen": "2026-11-17T12:37:22+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "c10e7a5ad6226af5": {
@@ -6455,7 +6455,7 @@
   "id": "dde2a01c4a49038b",
   "content_hash": "039db988a2d043ec",
   "first_seen": "2026-11-18T12:28:41+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "8014b0b2d65657b2": {
@@ -6534,7 +6534,7 @@
   "id": "1c159c4ef7afb07a",
   "content_hash": "38f984afd6672102",
   "first_seen": "2026-11-19T12:19:22+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "ec7943881ed8a34d": {
@@ -6571,7 +6571,7 @@
   "id": "ec7943881ed8a34d",
   "content_hash": "e9074403c06e1fe1",
   "first_seen": "2026-11-19T12:19:22+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "4c7d0004b8fffc52": {
@@ -6651,7 +6651,7 @@
   "id": "37d284445b42d743",
   "content_hash": "fa2cc18440795a7c",
   "first_seen": "2026-11-20T12:19:48+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "39a2b918f497ce2d": {
@@ -6687,7 +6687,7 @@
   "id": "39a2b918f497ce2d",
   "content_hash": "7bdfcf0d0193b36e",
   "first_seen": "2026-11-20T12:19:48+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "c590763287b92f50": {
@@ -6724,7 +6724,7 @@
   "id": "c590763287b92f50",
   "content_hash": "e9b32da108287049",
   "first_seen": "2026-11-20T12:19:48+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "52846802da98c8fa": {
@@ -6762,7 +6762,7 @@
   "id": "52846802da98c8fa",
   "content_hash": "06923c520e57f82b",
   "first_seen": "2026-11-20T12:19:48+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "bbe9d7f5168b4531": {
@@ -6797,7 +6797,7 @@
   "id": "bbe9d7f5168b4531",
   "content_hash": "55b1eb82a5342083",
   "first_seen": "2026-11-24T14:24:37+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "3d013d5c13c2a879": {
@@ -6832,7 +6832,7 @@
   "id": "3d013d5c13c2a879",
   "content_hash": "e266c99e68fb12cc",
   "first_seen": "2026-11-24T14:24:37+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "a6f04d3545fa3aff": {
@@ -6869,7 +6869,7 @@
   "id": "a6f04d3545fa3aff",
   "content_hash": "c9255ca42bf24216",
   "first_seen": "2026-11-25T13:43:00+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "2fcff43977239477": {
@@ -6904,7 +6904,7 @@
   "id": "2fcff43977239477",
   "content_hash": "3bc3b57da0c14d05",
   "first_seen": "2026-11-25T13:43:00+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "a743452af3eca8b6": {
@@ -6950,7 +6950,7 @@
   "id": "a743452af3eca8b6",
   "content_hash": "59ead969f676aa30",
   "first_seen": "2026-11-26T13:21:27+00:00",
-  "last_seen": "2026-11-29T12:46:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
   "is_open": true
  },
  "f844086a47e6a522": {
@@ -7020,5 +7020,110 @@
   "first_seen": "2026-11-27T13:19:09+00:00",
   "last_seen": "2026-11-27T13:19:09+00:00",
   "is_open": false
+ },
+ "3b4a89f2c6ad25e0": {
+  "source": "jobtech",
+  "source_id": "31795180",
+  "company": "ASSA ABLOY Entrance Systems Pedestrian AB",
+  "title": "ASSA ABLOY söker ekonomistudent för LIA/Praktik",
+  "url": "https://assaabloy.jobs2web.com/job-invite/52559/",
+  "description": "ASSA ABLOY söker ekonomistudent för LIA/Praktik\nVi söker en strukturerad och nyfiken LIA-praktikant till vår ekonomiavdelning. Under din praktik blir du en del av vårt ekonomiteam och får möjlighet att omsätta dina teoretiska kunskaper i praktiken samtidigt som du får en bred inblick i ekonomiarbetet i en internationell verksamhet.\nUnder praktikperioden kommer du att möta en rad olika arbetsuppgifter som tillfaller ekonomiavdelningen med mål att du efter perioden har utvecklat en god förståelse för ekonomifunktionens roll i verksamheten och känner dig trygg i flera centrala ekonomiprocesser.\nOm oss\nASSA ABLOY Entrance Systems är ett globalt företag ledande inom dörr- och accesslösningar som gör miljöer säkrare och mer tillgängliga. Med ett heltäckande synsätt på flödet av människor och varor skapar vi säkra, praktiska, trygga och tillförlitliga automatiska entrélösningar - med bästa möjliga balans mellan kostnad, kvalitet och livstidsprestanda. Läs mer på: www.assaabloyentrance.se\nEkonomi, administration och uppföljning\nSom praktikant kommer du bland annat att få:\nStötta ekonomiavdelningen i det löpande ekonomiarbetet.\nArbeta med hantering och registrering av leverantörsfakturor.\nDelta i arbetet med kundreskontra och uppföljning av betalningar.\nAssistera vid kontoavstämningar och ekonomiska kontroller.\nVara behjälplig vid månadsbokslut och andra återkommande ekonomiprocesser.\nDelta i förbättringsarbete inom ekonomiområdet.\nFå inblick i hur ekonomifunktionen samverkar med andra delar av verksamheten.\nLära dig våra ekonomisystem och interna processer.\n\nVem är du?\nDu är noggrann, ansvarstagande och har ett strukturerat arbetssätt. Du tycker om att arbeta med siffror, har lätt för att skapa ordning och trivs med uppgifter som kräver både analys och precision. Du är nyfiken och vågar ställa frågor för att utvecklas.\nVi tror att du:\nStuderar en eftergymnasial utbildning inom ekonomi, redovisning, företagsekonomi eller liknande och söker en LIA-plats eller praktik.\nHar ett intresse för redovisning, ekonomistyrning och administrativa processer.\nÄr noggrann och har ett öga för detaljer.\nÄr ansvarstagande\nHar god datorvana och lätt för att lära dig nya system.\nHar goda kunskaper i svenska och engelska, både i tal och skrift.\nHar god samarbetsförmåga och bidrar till en positiv arbetsmiljö.\n\nDet här får du\nPraktisk erfarenhet från en ekonomifunktion i ett växande företag.\nMöjlighet att omsätta dina studier i verkliga arbetsuppgifter.\nIntroduktion till våra ekonomisystem och arbetssätt.\nStöd och handledning från erfarna kollegor och handledare.\nMöjlighet att utveckla kunskap inom redovisning, ekonomisk uppföljning och administration.\nErfarenhet av att arbeta i en verksamhet där kvalitet, samarbete och utveckling står i fokus.\nEn möjlighet att bygga värdefulla kontakter och erfarneheter för framtiden.\n\nVarför ASSA ABLOY?\nVi tror på att utveckla framtidens talanger och erbjuder en praktikplats där du får arbeta nära verksamheten, ta eget ansvar och utvecklas tillsammans med engagerade kollegor. Här får du möjlighet att bygga erfarenhet inom ekonomi samtidigt som du lär känna en internationell organisation med många karriärmöjligheter.\nLåter det intressant?\nSkicka in din ansökan redan idag! Vi arbetar med löpande urval och ser fram emot att höra mer om dig, dina studier och vad du hoppas få ut av din praktikperiod. Vid frågor är du välkommen att kontakta HR-Partner Thea Nilsson (thea.nilsson@assaabloy.com) eller Accountant Vicky Stenmark (Vicky.stenmark@assaabloy.com)\nPlacering: Huvudkontoret i Landskrona\nOmfattning: Enligt utbildningens LIA-/praktikupplägg\nStart: Våren 2027 eller enligt överenskommelse",
+  "posted_at": "2026-11-30T15:04:35+00:00",
+  "deadline": "2027-01-31T23:59:59+00:00",
+  "pay": null,
+  "industry": "",
+  "company_slug": "5564648631",
+  "city": "Landskrona",
+  "country": "SE",
+  "type": "Internship",
+  "mode": "On-site",
+  "level": "B",
+  "min_year": 2,
+  "langs": [
+   "English",
+   "Swedish"
+  ],
+  "skills": [],
+  "fields": [
+   "Economics & Business"
+  ],
+  "about": "Som praktikant kommer du bland annat att få:",
+  "bullets": [],
+  "enriched": false,
+  "id": "3b4a89f2c6ad25e0",
+  "content_hash": "eb52c836d81d17cd",
+  "first_seen": "2026-11-30T14:42:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
+  "is_open": true
+ },
+ "cfeb211dd8737d47": {
+  "source": "jobtech",
+  "source_id": "31793070",
+  "company": "Kraftsam Rekrytering & Bemanning AB",
+  "title": "Praktik inom rekrytering och headhunting hos Kraftsam",
+  "url": "https://pnty-apply.ponty-system.se/kraftsam?id=2748&pnty_src=platsbanken",
+  "description": "Hur hittar man rätt person till ett uppdrag? Hur tar man reda på vad kunden faktiskt behöver? Och hur väcker man intresset hos en kandidat som redan har ett jobb och kanske aldrig hade sett annonsen?\nHos Kraftsam får du jobba med de frågorna i riktiga rekryteringar och lära dig av några av våra bästa rekryterare. Du får följa processen från det första samtalet med kunden till att vi presenterar kandidater och förklarar varför de passar för rollen.\nDet här får du göra\nVara med i samtal med kunder, ställa frågor om deras behov och hjälpa till att ta fram en kravprofil.\nLära dig headhunting genom att kartlägga var rätt kompetens finns, söka i vårt kandidatsystem, sociala medier och på LinkedIn och ta kontakt med personer som kan passa för rollen.\nSkriva och publicera jobbannonser och gå igenom inkomna ansökningar.\nRinga kandidater, hålla inledande intervjuer och lära dig att ställa följdfrågor om erfarenhet, motivation och vad de vill göra härnäst.\nMatcha kandidater mot kundens behov och presentera vad som gör varje person intressant för uppdraget.\nProva hur vi använder AI och andra digitala verktyg för att stötta arbetet med search och rekrytering.\n\nVi rekryterar över branschgränserna. Du får jobba med olika typer av företag och lära känna roller som återkommer i många branscher, till exempel inom försäljning, ekonomi, administration och teknik. En kandidat kan ha precis den erfarenhet kunden behöver, även om personen kommer från en helt annan bransch.\nVem söker vi?\nVi söker dig som är nyfiken på människor och vill förstå hur företag hittar rätt kompetens. Du gillar att ta kontakt, vågar lyfta telefonen och följer upp det du har påbörjat. Du får handledning av våra rekryterare och tar mer eget ansvar i takt med att du lär dig.\nVi ser gärna att du:\nGår en utbildning där praktik ingår och kan vara hos oss i minst 2,5 månader, gärna längre.\nÄr intresserad av rekrytering, headhunting och kunddialog.\nUttrycker dig väl på svenska i tal och skrift.\nÄr strukturerad och bekväm med att arbeta i digitala system.\n\nHar du tidigare jobbat med försäljning, service, kundkontakt, administration eller rekrytering är det meriterande.\nDet här erbjuder vi\nDu blir en del av rekryteringsteamet på vårt kontor på Odengatan i Stockholm. Du får arbeta med riktiga kunduppdrag, få löpande feedback och utvecklas inom search, intervjuteknik och kandidatbedömning. Hos oss har praktik tidigare lett till anställning, och det kan finnas möjlighet att fortsätta efter praktiken om samarbetet fungerar bra.\nOm Kraftsam\nKraftsam är ett rekryterings- och bemanningsföretag som hjälper företag och offentliga organisationer att hitta rätt kompetens. Vi arbetar både med rekrytering och konsultlösningar och har återkommande uppdrag inom bland annat infrastruktur, teknik, administration, ekonomi och IT.\nPraktisk information\nPlaceringsort: Stockholm\nOmfattning: Enligt överenskommelse och praktikperiod\nStart: Enligt överenskommelse\nAnsökan\nSkicka in din ansökan redan idag. Berätta gärna kort varför du är intresserad av rekrytering och vad du vill få ut av din praktik hos oss.\nVi går igenom ansökningar löpande.\nVälkommen med din ansökan!\nÖppen för alla\nVi fokuserar på din kompetens, inte dina övriga förutsättningar. Vi är öppna för att anpassa rollen eller arbetsplatsen efter dina behov.",
+  "posted_at": "2026-11-30T11:11:07+00:00",
+  "deadline": "2027-01-31T23:59:59+00:00",
+  "pay": null,
+  "industry": "",
+  "company_slug": "5590649207",
+  "city": "Stockholm",
+  "country": "SE",
+  "type": "Internship",
+  "mode": "On-site",
+  "level": "B",
+  "min_year": 2,
+  "langs": [
+   "English",
+   "Swedish"
+  ],
+  "skills": [],
+  "fields": [
+   "Economics & Business"
+  ],
+  "about": "",
+  "bullets": [],
+  "enriched": false,
+  "id": "cfeb211dd8737d47",
+  "content_hash": "90dd842fa11cb177",
+  "first_seen": "2026-11-30T14:42:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
+  "is_open": true
+ },
+ "ff1bde4f3084b54a": {
+  "source": "jobtech",
+  "source_id": "31791457",
+  "company": "Lunds Kommuns Parkeringsaktiebolag",
+  "title": "Studentmedarbetare inom avtalsförvaltning (20 %)",
+  "url": "https://lkpab.se/",
+  "description": "Vill du kombinera dina juridiska, ekonomiska eller samhällsvetenskapliga studier med praktisk erfarenhet inom offentlig upphandling?\nLunds kommuns parkeringsbolag söker nu en engagerad och analytisk studentmedarbetare som vill bidra till ett viktigt utvecklingsarbete. Vi står inför en omfattande digitalisering av vår upphandlings- och avtalsprocess och behöver först strukturera, klassificera och kvalitetssäkra vårt befintliga avtals och upphandlingsunderlag.\nDet här är en spännande möjlighet för dig som studerar juridik eller annan relevant utbildning och vill få värdefull erfarenhet av offentlig upphandling, avtalsrätt och informationshantering i en kommunal verksamhet.\nOm oss\nLunds kommuns parkeringsbolag arbetar för en framkomlig, tillgänglig och säker stad genom att erbjuda attraktiva parkeringslösningar för både privatpersoner och organisationer. Våra medarbetare har en viktig roll i att skapa ordning, tillgänglighet och trivsel i stadsmiljön.\nVi är en verksamhet i utveckling där digitalisering, kvalitet och effektivitet står högt på agendan.\nArbetsuppgifter\nSom studentmedarbetare kommer du att stödja verksamheten i arbetet med att kartlägga och strukturera bolagets avtal och upphandlingar. Arbetet utgör en viktig grund för framtida digitalisering och utveckling av våra processer.\nDina arbetsuppgifter kommer bland annat att omfatta:\nGenomgång av arkiv, diarier och dokumenthanteringssystem.\nIdentifiering, inventering och klassificering av avtal och upphandlingar.\nAnalys av avtalstyper, avtalsperioder och upphandlingsformer.\nStrukturering och dokumentation av material inför digitalisering.\nBidra med förslag på processer och arbetssätt för effektiv avtals- och inköpshantering.\nStöd i utvecklingen av rutiner kopplade till offentlig upphandling och avtalsförvaltning.\n\nKvalifikationer\nVi söker dig som:\nStuderar på universitet eller högskola och har kommit en bit i dina studier.\nHar goda kunskaper inom lagen om offentlig upphandling (LOU) och relaterad upphandlingsjuridik.\nHar förståelse för olika upphandlingsformer, tröskelvärden och regelverk inom offentlig sektor.\nHar god förmåga att analysera dokument och strukturera information.\nKan uttrycka dig väl i tal och skrift på svenska.\n\nMeriterande\nJuristprogrammet eller annan relevant högskoleutbildning inom juridik, handelsrätt, offentlig förvaltning, ekonomi eller inköp.\nErfarenhet av arbete med avtal, upphandling, inköp eller dokumenthantering.\nKunskaper inom avtalsrätt, ramavtal, kommersiella villkor, sekretessfrågor och överprövningar.\nErfarenhet av digitala dokument- eller ärendehanteringssystem.\n\nPersonliga egenskaper\nFör att trivas i rollen tror vi att du är:\nNoggrann och strukturerad.\nAnalytisk och lösningsorienterad.\nSjälvständig och ansvarstagande.\nKommunikativ och samarbetsinriktad.\nNyfiken på offentlig verksamhet och utvecklingsarbete.\n\nAnställningsvillkor\nOmfattning: Cirka 20 % av heltid.\nAnställningsform: Tidsbegränsad studentanställning.\nTillträde: Enligt överenskommelse.\nPlacering: Lund.\n\nVälkommen med din ansökan\nVill du få praktisk erfarenhet inom offentlig upphandling och samtidigt bidra till utvecklingen av en viktig kommunal verksamhet? Då ser vi fram emot din ansökan.\nUrval och intervjuer kan komma att ske löpande, så vänta inte med att skicka in din ansökan.\nLunds kommuns parkeringsbolag - för en tillgänglig, trygg och hållbar stad.",
+  "posted_at": "2026-11-30T08:25:15+00:00",
+  "deadline": "2026-12-07T23:59:59+00:00",
+  "pay": null,
+  "industry": "",
+  "company_slug": "5560174863",
+  "city": "Lund",
+  "country": "SE",
+  "type": "Part-time",
+  "mode": "On-site",
+  "level": "B",
+  "min_year": 2,
+  "langs": [
+   "English",
+   "Swedish"
+  ],
+  "skills": [],
+  "fields": [
+   "Economics & Business"
+  ],
+  "about": "Dina arbetsuppgifter kommer bland annat att omfatta:",
+  "bullets": [],
+  "enriched": false,
+  "id": "ff1bde4f3084b54a",
+  "content_hash": "e29f21efbe7fb066",
+  "first_seen": "2026-11-30T14:42:56+00:00",
+  "last_seen": "2026-11-30T14:42:56+00:00",
+  "is_open": true
  }
 }
