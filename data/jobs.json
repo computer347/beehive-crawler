@@ -4862,7 +4862,7 @@
   "id": "bc568d7d093379ea",
   "content_hash": "98e42f524c9c4b25",
   "first_seen": "2026-11-03T11:28:02+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "ffe2c2c0478a0b1d": {
@@ -5511,7 +5511,7 @@
   "id": "453b92707c1ce553",
   "content_hash": "518aa941ac5e4e5d",
   "first_seen": "2026-11-09T12:19:08+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "6d98ce56bedf8ed1": {
@@ -5552,7 +5552,7 @@
   "id": "6d98ce56bedf8ed1",
   "content_hash": "7bc546d99a38142f",
   "first_seen": "2026-11-09T12:19:08+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "5d99e6ba89f83f4f": {
@@ -5894,7 +5894,7 @@
   "id": "d0abdf58c186ff21",
   "content_hash": "295952901dfbf969",
   "first_seen": "2026-11-13T11:42:30+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "b4ab5f10559e385d": {
@@ -6165,7 +6165,7 @@
   "id": "fd913ed6d7b97824",
   "content_hash": "cdc1b802b2eaaa5f",
   "first_seen": "2026-11-17T12:37:22+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "924abc7b9786b07c": {
@@ -6201,7 +6201,7 @@
   "id": "924abc7b9786b07c",
   "content_hash": "b87df2f818fa1ad8",
   "first_seen": "2026-11-17T12:37:22+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "d6621e5606af3813": {
@@ -6239,7 +6239,7 @@
   "id": "d6621e5606af3813",
   "content_hash": "c505539abaf379c7",
   "first_seen": "2026-11-17T12:37:22+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "5f91f1e5424be53c": {
@@ -6279,7 +6279,7 @@
   "id": "5f91f1e5424be53c",
   "content_hash": "8e1d38c9f38ee431",
   "first_seen": "2026-11-17T12:37:22+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "af0d1de536c28f65": {
@@ -6455,7 +6455,7 @@
   "id": "dde2a01c4a49038b",
   "content_hash": "039db988a2d043ec",
   "first_seen": "2026-11-18T12:28:41+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "8014b0b2d65657b2": {
@@ -6651,7 +6651,7 @@
   "id": "37d284445b42d743",
   "content_hash": "fa2cc18440795a7c",
   "first_seen": "2026-11-20T12:19:48+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "39a2b918f497ce2d": {
@@ -6687,7 +6687,7 @@
   "id": "39a2b918f497ce2d",
   "content_hash": "7bdfcf0d0193b36e",
   "first_seen": "2026-11-20T12:19:48+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "c590763287b92f50": {
@@ -6724,7 +6724,7 @@
   "id": "c590763287b92f50",
   "content_hash": "e9b32da108287049",
   "first_seen": "2026-11-20T12:19:48+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "52846802da98c8fa": {
@@ -6762,7 +6762,7 @@
   "id": "52846802da98c8fa",
   "content_hash": "06923c520e57f82b",
   "first_seen": "2026-11-20T12:19:48+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "bbe9d7f5168b4531": {
@@ -6797,7 +6797,7 @@
   "id": "bbe9d7f5168b4531",
   "content_hash": "55b1eb82a5342083",
   "first_seen": "2026-11-24T14:24:37+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "3d013d5c13c2a879": {
@@ -6869,7 +6869,7 @@
   "id": "a6f04d3545fa3aff",
   "content_hash": "c9255ca42bf24216",
   "first_seen": "2026-11-25T13:43:00+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "2fcff43977239477": {
@@ -6950,7 +6950,7 @@
   "id": "a743452af3eca8b6",
   "content_hash": "59ead969f676aa30",
   "first_seen": "2026-11-26T13:21:27+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "f844086a47e6a522": {
@@ -7088,7 +7088,7 @@
   "id": "cfeb211dd8737d47",
   "content_hash": "90dd842fa11cb177",
   "first_seen": "2026-11-30T14:42:56+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "ff1bde4f3084b54a": {
@@ -7158,7 +7158,7 @@
   "id": "ef0dcb9d2f737148",
   "content_hash": "a3c3eaafb4dffdfe",
   "first_seen": "2026-12-01T22:03:10+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "064d970bd3baed54": {
@@ -7193,7 +7193,7 @@
   "id": "064d970bd3baed54",
   "content_hash": "fbbb0aa2c05fc31c",
   "first_seen": "2026-12-01T22:03:10+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "d9a9a69ac0008037": {
@@ -7230,7 +7230,7 @@
   "id": "d9a9a69ac0008037",
   "content_hash": "5a5d5c03a2ecd75b",
   "first_seen": "2026-12-01T22:03:10+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "ef78c15ef7d9dfd5": {
@@ -7267,7 +7267,7 @@
   "id": "ef78c15ef7d9dfd5",
   "content_hash": "1755444b306b6488",
   "first_seen": "2026-12-01T22:03:10+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "bc14f3f03a31af75": {
@@ -7340,7 +7340,7 @@
   "id": "7296821cee33a5e0",
   "content_hash": "3af8a80635b75939",
   "first_seen": "2026-12-01T22:03:10+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "8650566317134b14": {
@@ -7409,7 +7409,7 @@
   "id": "e25e76b6fecd4803",
   "content_hash": "06af26967b41ba8f",
   "first_seen": "2026-12-03T03:18:00+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "e0af0a91a9a911ed": {
@@ -7444,7 +7444,7 @@
   "id": "e0af0a91a9a911ed",
   "content_hash": "d2839891bbcb4201",
   "first_seen": "2026-12-04T04:53:58+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "7d04e82fe51c88ea": {
@@ -7530,7 +7530,7 @@
   "id": "f9a6e204df7c9c0e",
   "content_hash": "112e81219aaa8169",
   "first_seen": "2026-12-08T15:00:54+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  },
  "52a7f52fde1c2798": {
@@ -7565,7 +7565,344 @@
   "id": "52a7f52fde1c2798",
   "content_hash": "f6aa0a627969ce8d",
   "first_seen": "2026-12-08T15:00:54+00:00",
-  "last_seen": "2026-12-13T18:39:17+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
+  "is_open": true
+ },
+ "6bd16ad8e37c3840": {
+  "source": "jobtech",
+  "source_id": "31849841",
+  "company": "The We Select Company AB",
+  "title": "Extrajobb / Deltid  Konstruktör/Ritare",
+  "url": "https://r-contracting-ab.weselect.com/p/73767-extrajobb-deltid-konstruktorritare?utm_source=ams&utm_medium=job_boards&utm_campaign=weselect_ams_campaign#apply-form",
+  "description": "R-Contracting AB | Åby | ca 50 % | Timanställning, flexibla arbetstider\nStuderar du maskinteknik eller elteknik på Campus Norrköping och vill få verklig arbetslivserfarenhet vid sidan av studierna? Vi söker dig som vill hjälpa oss hålla våra tekniska ritningar uppdaterade och bidra till vår produktutveckling.\nOm jobbet\nDu arbetar med att uppdatera och ta fram mekanikritningar i Autodesk Inventor. Jobbet passar dig som vill kombinera teori med praktik och se hur konstruktion fungerar i ett riktigt tillverkningsföretag.\nVi söker dig som\nStuderar maskinteknik eller elteknik på Linköpings universitet (campus Norrköping)\nHar kunskaper i Autodesk Inventor eller liknande 3D-CAD\nÄr noggrann och strukturerad\nKan arbeta ca 50 % med flexibla arbetstider under dagtid\n\nOm oss\nR-CON designar och tillverkar brandpumpanläggningar för sprinklersystem. Vi har funnits sedan 1988 och är marknadsledande i Norden inom vårt område. Vi är lokaliserade fräscha lokaler i Åby utanför Norrköping.\nFrågor besvaras av arvid.sunden-cullberg@r-con.se. Vi intervjuar löpande till denna position, så skicka in din ansökan så snart som möjligt.",
+  "posted_at": "2026-12-14T14:43:00+00:00",
+  "deadline": "2027-01-13T23:59:59+00:00",
+  "pay": null,
+  "industry": "",
+  "company_slug": "5568411671",
+  "city": "Norrköping",
+  "country": "SE",
+  "type": "Part-time",
+  "mode": "On-site",
+  "level": "B",
+  "min_year": 2,
+  "langs": [
+   "English",
+   "Swedish"
+  ],
+  "skills": [
+   "CAD (SolidWorks)"
+  ],
+  "fields": [
+   "Mechanical Engineering",
+   "Electrical Engineering"
+  ],
+  "about": "",
+  "bullets": [],
+  "enriched": false,
+  "id": "6bd16ad8e37c3840",
+  "content_hash": "fa1436769d4aa044",
+  "first_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
+  "is_open": true
+ },
+ "20fdfc9c4bd036f9": {
+  "source": "jobtech",
+  "source_id": "31848201",
+  "company": "Skatteverket",
+  "title": "Trainee Systemutvecklare Java",
+  "url": "https://skatteverket.varbi.com/se/what:job/jobID:999040/type:job/where:125/apply:1",
+  "description": "Som trainee hos oss är du med och bygger våra samhällsviktiga system som är en del av grunden för ett fungerande samhälle. Vi söker dig som är nyexaminerad och vill utvecklas tillsammans med oss. Vi skapar möjligheter och förutsättningar – resten är upp till dig. Upptäck ett mångsidigt uppdrag!\nOm jobbet \nSom trainee inom systemutveckling ingår du i ett av våra agila utvecklingsteam från dag ett. I nära samverkan med verksamheten levererar teamen färdiga lösningar som förenklar för miljontals privatpersoner och företag. Våra system bidrar till ett väl fungerande samhälle genom att skapa förutsättningar för bland annat beskattning, folkbokföring, demokratiska val, brottsbekämpning och internationella samarbeten.\nSkatteverkets it-traineeprogram är inne på sitt sjätte år och vi planerar nu för nästa start. Under programmet får du kunskap om Skatteverkets verksamhet och bygger på din erfarenhet. Du har en individuell utvecklingsplan som följs upp och revideras under programperioden så att du kan skapa det bästa upplägget utifrån dina förutsättningar och verksamhetens behov. Du har en erfaren mentor som stöd och bollplank. Traineeprogrammet pågår 12 månader och din vardag består av praktik, utbildning, temadagar och workshops, parallellt med att du jobbar i teamet. Programmets upplägg är noga framtaget för att du ska ha den bästa starten på din karriär.  Självklart inleds programmet med en kick-off. Läs mer på Skatteverkets traineeprogram | Skatteverket.\nDu kommer primärt utveckla med Red Hat OpenShift (OCP) som målmiljö. För versionshantering används Git och GitHub. För back-end används Java/Spring Boot och för front-end används bl a Angular och React. Integrationsområdet utvecklar i en miljö som består av Mulesoft, ActiveMQ, REST- och SOAP-baserade API:er. Vissa applikationer körs i RedHat Enterprise Linux (RHEL7) med Oracle produktfamilj, databas, applikationsserver och processmotor.\nSom trainee och systemutvecklare får du använda din problemlösningsförmåga till att skapa system som underlättar vardagen för många. På vår stora it-avdelning med nära 1900 kollegor har du möjlighet att utvecklas samtidigt som du bidrar till samhällsnyttan. Du har flexibel arbetstid och det är en självklarhet för oss att du ska ha en balans mellan arbete och fritid.\nSkatteverkets it-avdelning arbetar aktivt för att främja en inkluderande arbetsplats som präglas av jämställdhet och mångfald där alla medarbetare får lika möjligheter att bidra och utvecklas. Läs mer på Jobba med it hos oss.\nDu tillhör Företagsbeskattningsenheten på it-avdelningen, med placering i Umeå. På vår sektion är vi 32 kollegor.\nOm dig\nFör att göra ett bra jobb och trivas hos oss på Skatteverket behöver du vara lyhörd, tänka nytt och ta ansvar. Du ska också leva upp till vår medarbetarpolicy.\nI det här jobbet ska du:\nvara en teamspelare och se till både gruppens och din egen prestation\nta egna initiativ, tänka nytt och föreslå lösningar\nkunna analysera informationsflöden, se samband, mönster och avgränsa \nvara målfokuserad och ha förmågan att driva din egen och verksamhetens utveckling framåt\nuttrycka dig väl i tal och skrift på svenska.\n\nDu ska även ha:\nen pågående eller nyligen avslutad relevant utbildning inom it som civilingenjör, högskoleingenjör eller med inriktning systemvetenskap/datavetenskap (minst 180 hp) med examen från år 2025 eller framåt, dock senast augusti 2027 (OBS, YH-utbildning eller motsvarande godtas ej).\nrelevant erfarenhet av systemutveckling i programmeringsspråket Java från studietiden (minst 30 hp)\nrelevant erfarenhet av frontendutveckling från studietiden. \n\nBra att veta\nAnställningen är tillsvidare och kan inledas med provanställning i sex månader.\nVar noga när du besvarar frågorna i slutet av din ansökan, eftersom svaren ligger till grund för det första urvalet. För att kunna gå vidare i rekryteringsprocessen måste du också ha bifogat underlag som styrker din utbildning senast sista ansökningsdag.\nAnsvariga kontaktpersoner har begränsad tillgänglighet under semesterperioden. Om du önskar komma i kontakt med någon av oss, mejla oss gärna så hjälper vi dig vidare så snart vi kan. Intervjuerna planeras att genomföras med start under vecka 10 & 11.\nEn anställning hos oss kan innebära placering i säkerhetsklass. En säkerhetsprövning med registerkontroll enligt säkerhetsskyddslagen (2018:585) kan därför komma att genomföras före beslut om anställning. För en del av våra arbetsuppgifter i säkerhetsklass krävs svenskt medborgarskap.\nPå skatteverket.se/jobb kan du exempelvis läsa om vår samhällsbärande roll, fördelarna med att jobba hos oss och hur det går till när du söker våra jobb.\nNär du ansöker bifogar du ditt cv. Vi använder inte personligt brev i våra rekryteringar och du ska därför inte bifoga det i din ansökan.\nVälkommen med din ansökan!\nSkatteverket har en samhällsbärande roll. Vårt arbete berör alla privatpersoner och företag och genom vårt uppdrag bidrar vi till ett väl fungerande samhälle. Vår utveckling är kunddriven och vi samverkar med andra för att skapa effektiva lösningar. Tillsammans gör vi samhället möjligt.",
+  "posted_at": "2026-12-14T11:23:34+00:00",
+  "deadline": "2027-01-31T23:59:59+00:00",
+  "pay": null,
+  "industry": "",
+  "company_slug": "2021005448",
+  "city": "Umeå",
+  "country": "SE",
+  "type": "Graduate",
+  "mode": "On-site",
+  "level": "M",
+  "min_year": 4,
+  "langs": [
+   "English",
+   "Swedish"
+  ],
+  "skills": [
+   "Git",
+   "React"
+  ],
+  "fields": [
+   "Computer Science"
+  ],
+  "about": "Som trainee hos oss är du med och bygger våra samhällsviktiga system som är en del av grunden för ett fungerande samhälle.",
+  "bullets": [],
+  "enriched": false,
+  "id": "20fdfc9c4bd036f9",
+  "content_hash": "e54a3a1ce17e4533",
+  "first_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
+  "is_open": true
+ },
+ "313e654bb2e2f694": {
+  "source": "jobtech",
+  "source_id": "31848186",
+  "company": "Skatteverket",
+  "title": "Trainee Systemutvecklare Java",
+  "url": "https://skatteverket.varbi.com/se/what:job/jobID:991372/type:job/where:125/apply:1",
+  "description": "Som trainee hos oss är du med och bidrar till den digitala transformationen som är en del av grunden för ett fungerande samhälle. Vi söker dig som är nyexaminerad och vill utvecklas tillsammans med oss. Vi skapar möjligheter och förutsättningar – resten är upp till dig. Upptäck ett mångsidigt uppdrag!\nOm jobbet \nSom trainee inom systemutveckling ingår du i ett av våra agila utvecklingsteam från dag ett. I nära samverkan med verksamheten levererar teamen färdiga lösningar som förenklar för miljontals privatpersoner och företag. Våra system bidrar till ett väl fungerande samhälle genom att skapa förutsättningar för bland annat beskattning, folkbokföring, demokratiska val, brottsbekämpning och internationella samarbeten.\nSkatteverkets it-traineeprogram är inne på sitt sjätte år och vi planerar nu för nästa start. Under programmet får du kunskap om Skatteverkets verksamhet och bygger på din erfarenhet. Du har en individuell utvecklingsplan som följs upp och revideras under programperioden så att du kan skapa det bästa upplägget utifrån dina förutsättningar och verksamhetens behov. Du har en erfaren mentor som stöd och bollplank. Traineeprogrammet pågår 12 månader och din vardag består av praktik, utbildning, temadagar och workshops, parallellt med att du jobbar i teamet. Programmets upplägg är noga framtaget för att du ska ha den bästa starten på din karriär. Självklart inleds programmet med en kick-off. Läs mer på Skatteverkets traineeprogram | Skatteverket\nDu kommer primärt att utveckla med Red Hat OpenShift (OCP) som målmiljö. För versionshantering används Git och GitHub. För back-end används Java/Spring Boot och för front-end används bl a Angular och React. Integrationsområdet utvecklar i en miljö som består av Mulesoft, ActiveMQ, REST- och SOAP-baserade API:er. Vissa applikationer körs i RedHat Enterprise Linux (RHEL7) med Oracle produktfamilj, databas, applikationsserver och processmotor.\nSom trainee och systemutvecklare får du använda din problemlösningsförmåga till att skapa system som underlättar vardagen för många. På vår stora it-avdelning med nära 1900 kollegor har du möjlighet att utvecklas samtidigt som du bidrar till samhällsnyttan. Du har flexibel arbetstid och det är en självklarhet för oss att du ska ha en balans mellan arbete och fritid.\nSkatteverkets it-avdelning arbetar aktivt för att främja en inkluderande arbetsplats som präglas av jämställdhet och mångfald där alla medarbetare får lika möjligheter att bidra och utvecklas. Läs mer på Jobba med IT hos oss.\nDu tillhör Företagsbeskattningsenheten på it-avdelningen, med placering i Västerås. På vår sektion är vi 22 kollegor.\nOm dig\nFör att göra ett bra jobb och trivas hos oss på Skatteverket behöver du vara lyhörd, tänka nytt och ta ansvar. Du ska också leva upp till vår medarbetarpolicy.\nI det här jobbet ska du:\nvara en teamspelare och se till både gruppens och din egen prestation\nta egna initiativ, tänka nytt och föreslå lösningar\nkunna analysera informationsflöden, se samband, mönster och avgränsa \nvara målfokuserad och ha förmågan att driva din egen och verksamhetens utveckling framåt\nuttrycka dig väl i tal och skrift på svenska.\n\nDu ska även ha:\nen pågående eller nyligen avslutad relevant utbildning inom it som civilingenjör, högskoleingenjör eller med inriktning systemvetenskap/datavetenskap (minst 180 hp) med examen från år 2025 eller framåt, dock senast augusti 2027 (OBS, YH-utbildning eller motsvarande godtas ej)\nrelevant erfarenhet av systemutveckling i programmeringsspråket Java från studietiden (minst 30 hp) \nrelevant erfarenhet av frontendutveckling från studietiden. \n\nBra att veta\nAnställningen är tillsvidare och kan inledas med provanställning i sex månader.\nVar noga när du besvarar frågorna i slutet av din ansökan, eftersom svaren ligger till grund för det första urvalet. För att kunna gå vidare i rekryteringsprocessen måste du också ha bifogat underlag som styrker din utbildning senast sista ansökningsdag.\nAnsvariga kontaktpersoner har begränsad tillgänglighet under semesterperioden. Om du önskar komma i kontakt med någon av oss, mejla oss gärna så hjälper vi dig vidare så snart vi kan. Intervjuerna planeras att genomföras med start under vecka 10 & 11.\nEn anställning hos oss kan innebära placering i säkerhetsklass. En säkerhetsprövning med registerkontroll enligt säkerhetsskyddslagen (2018:585) kan därför komma att genomföras före beslut om anställning. För en del av våra arbetsuppgifter i säkerhetsklass krävs svenskt medborgarskap.\nPå skatteverket.se/jobb kan du exempelvis läsa om vår samhällsbärande roll, fördelarna med att jobba hos oss och hur det går till när du söker våra jobb.\nNär du ansöker bifogar du ditt cv. Vi använder inte personligt brev i våra rekryteringar och du ska därför inte bifoga det i din ansökan.\nVälkommen med din ansökan!\nSkatteverket har en samhällsbärande roll. Vårt arbete berör alla privatpersoner och företag och genom vårt uppdrag bidrar vi till ett väl fungerande samhälle. Vår utveckling är kunddriven och vi samverkar med andra för att skapa effektiva lösningar. Tillsammans gör vi samhället möjligt.",
+  "posted_at": "2026-12-14T11:20:58+00:00",
+  "deadline": "2027-01-31T23:59:59+00:00",
+  "pay": null,
+  "industry": "",
+  "company_slug": "2021005448",
+  "city": "Västerås",
+  "country": "SE",
+  "type": "Graduate",
+  "mode": "On-site",
+  "level": "M",
+  "min_year": 4,
+  "langs": [
+   "English",
+   "Swedish"
+  ],
+  "skills": [
+   "Git",
+   "React"
+  ],
+  "fields": [
+   "Computer Science"
+  ],
+  "about": "Som trainee hos oss är du med och bidrar till den digitala transformationen som är en del av grunden för ett fungerande samhälle.",
+  "bullets": [],
+  "enriched": false,
+  "id": "313e654bb2e2f694",
+  "content_hash": "68995332eb761636",
+  "first_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
+  "is_open": true
+ },
+ "bfc7b2cbc9765f89": {
+  "source": "jobtech",
+  "source_id": "31847976",
+  "company": "Skatteverket",
+  "title": "Trainee Systemutvecklare",
+  "url": "https://skatteverket.varbi.com/se/what:job/jobID:990761/type:job/where:125/apply:1",
+  "description": "Som trainee hos oss är du med och bygger it-system som är en del av grunden för ett fungerande samhälle. Vi söker dig som är nyexaminerad och vill utvecklas tillsammans med oss. Vi skapar möjligheter och förutsättningar – resten är upp till dig. Upptäck ett mångsidigt uppdrag!\nOm jobbet \nSom trainee inom systemutveckling ingår du i ett av våra agila utvecklingsteam från dag ett. I nära samverkan med verksamheten levererar teamen färdiga lösningar som förenklar för miljontals privatpersoner och företag. Våra system bidrar till ett väl fungerande samhälle genom att skapa förutsättningar för bland annat beskattning, folkbokföring, demokratiska val, brottsbekämpning och internationella samarbeten.\nSkatteverkets it-traineeprogram är inne på sitt sjätte år och vi planerar nu för nästa start. Under programmet får du kunskap om Skatteverkets verksamhet och bygger på din erfarenhet. Du har en individuell utvecklingsplan som följs upp och revideras under programperioden så att du kan skapa det bästa upplägget utifrån dina förutsättningar och verksamhetens behov. Du har en erfaren mentor som stöd och bollplank. Traineeprogrammet pågår under 12 månader och din vardag består av utbildningar, praktiska övningar och workshops, parallellt med att du jobbar i teamet. Programmets upplägg är noga framtaget för att du ska ha den bästa starten på din karriär. Självklart inleds programmet med en kick-off. Läs mer på Skatteverkets traineeprogram | Skatteverket.\nDu ingår i ett agilt team som jobbar mot gemensamma mål. Du jobbar primärt med utveckling i Red Hat OpenShift (OCP). För versionshantering används Git och GitHub. För back-end används Java och Spring Boot, för front-end används React och Vue3. För testning används JUnit och Cypress, och för databashantering använder vi oss av SQL. Integrationsområdet utvecklar i en miljö som består av Mulesoft, ActiveMQ, REST- och SOAP-baserade API:er. Vissa applikationer körs i RedHat Enterprise Linux (RHEL7) med Oracle produktfamilj, databas, applikationsserver och processmotor.\nSom trainee och systemutvecklare får du använda din problemlösningsförmåga till att skapa system som underlättar vardagen för många. På vår stora it-avdelning med nära 1900 kollegor har du möjlighet att utvecklas samtidigt som du bidrar till samhällsnyttan. Du har flexibel arbetstid och det är en självklarhet för oss att du ska ha en balans mellan arbete och fritid.\nSkatteverkets it-avdelning arbetar aktivt för att främja en inkluderande arbetsplats som präglas av jämställdhet och mångfald där alla medarbetare får lika möjligheter att bidra och utvecklas. Läs mer på Jobba med it hos oss.\nDu tillhör antingen it sammanställningssektion eller it lönegaranti och deklarationssektionen, båda tillhörande it-utvecklingsenhet personbeskattning på it-avdelningen. Du är placerad i Sundbyberg och på respektive sektion är vi runt 20 kollegor. \nOm dig\nFör att göra ett bra jobb och trivas hos oss på Skatteverket behöver du vara lyhörd, tänka nytt och ta ansvar. Du ska också leva upp till vår medarbetarpolicy.\nI det här jobbet ska du:\nvara en teamspelare och se till både gruppens och din egen prestation\nta egna initiativ, tänka nytt och föreslå lösningar\nkunna analysera informationsflöden, se samband, mönster och avgränsa \nvara målfokuserad och ha förmågan att driva din egen och verksamhetens utveckling framåt\nuttrycka dig väl i tal och skrift på svenska.\n\nDu ska även ha:\nen pågående eller nyligen avslutad relevant utbildning inom it (minst 180 hp) från högskola eller universitet med examen från år 2025 eller framåt, dock senast augusti 2027. (OBS, YH-utbildning eller motsvarande godtas ej)\nrelevant erfarenhet av systemutveckling i programmeringsspråket Java från studietiden (minst 30 hp) \nrelevant erfarenhet av frontendutveckling från studietiden. \n\nBra att veta\nAnställningen är tillsvidare och kan inledas med provanställning i sex månader.\nVar noga när du besvarar frågorna i slutet av din ansökan, eftersom svaren ligger till grund för det första urvalet. För att kunna gå vidare i rekryteringsprocessen måste du också ha bifogat underlag som styrker din utbildning senast sista ansökningsdag.\nUnder perioden 19/12-6/1 har ansvariga kontaktpersoner begränsad tillgänglighet på grund av julledighet. Om du önskar komma i kontakt med någon av oss, mejla oss så hjälper vi dig vidare så snart vi kan. Intervjuerna planeras att genomföras med start under vecka 10 & 11.\nEn anställning hos oss kan innebära placering i säkerhetsklass. En säkerhetsprövning med registerkontroll enligt säkerhetsskyddslagen (2018:585) kan därför komma att genomföras före beslut om anställning. För en del av våra arbetsuppgifter i säkerhetsklass krävs svenskt medborgarskap.\nPå skatteverket.se/jobb kan du exempelvis läsa om vår samhällsbärande roll, fördelarna med att jobba hos oss och hur det går till när du söker våra jobb.\nNär du ansöker bifogar du ditt cv. Vi använder inte personligt brev i våra rekryteringar och du ska därför inte bifoga det i din ansökan.\nVälkommen med din ansökan!\nSkatteverket har en samhällsbärande roll. Vårt arbete berör alla privatpersoner och företag och genom vårt uppdrag bidrar vi till ett väl fungerande samhälle. Vår utveckling är kunddriven och vi samverkar med andra för att skapa effektiva lösningar. Tillsammans gör vi samhället möjligt.",
+  "posted_at": "2026-12-14T11:04:49+00:00",
+  "deadline": "2027-01-31T23:59:59+00:00",
+  "pay": null,
+  "industry": "",
+  "company_slug": "2021005448",
+  "city": "Sundbyberg",
+  "country": "SE",
+  "type": "Graduate",
+  "mode": "On-site",
+  "level": "B",
+  "min_year": 3,
+  "langs": [
+   "English",
+   "Swedish"
+  ],
+  "skills": [
+   "Git",
+   "SQL",
+   "React"
+  ],
+  "fields": [
+   "Computer Science"
+  ],
+  "about": "Som trainee hos oss är du med och bygger it-system som är en del av grunden för ett fungerande samhälle.",
+  "bullets": [],
+  "enriched": false,
+  "id": "bfc7b2cbc9765f89",
+  "content_hash": "1a193bd143a2f589",
+  "first_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
+  "is_open": true
+ },
+ "f19d7ff3411c9f2b": {
+  "source": "jobtech",
+  "source_id": "31846972",
+  "company": "Skatteverket",
+  "title": "Trainee Javautvecklare",
+  "url": "https://skatteverket.varbi.com/se/what:job/jobID:988722/type:job/where:125/apply:1",
+  "description": "Som trainee hos oss är du med och bygger it-infrastruktur som är en del av grunden för ett fungerande samhälle. Vi söker dig som är nyexaminerad och vill utvecklas tillsammans med oss. Vi skapar möjligheter och förutsättningar – resten är upp till dig. Upptäck ett mångsidigt uppdrag! \nOm jobbet \nSom trainee inom systemutveckling ingår du i ett av våra agila utvecklingsteam från dag ett. I nära samverkan med verksamheten levererar teamen färdiga lösningar som förenklar för miljontals privatpersoner och företag. Våra system bidrar till ett väl fungerande samhälle genom att skapa förutsättningar för bland annat beskattning, folkbokföring, demokratiska val, brottsbekämpning och internationella samarbeten. \nSkatteverkets it-traineeprogram är inne på sitt sjätte år och vi planerar nu för nästa start. Under programmet får du kunskap om Skatteverkets verksamhet och bygger på din erfarenhet. Du har en individuell utvecklingsplan som följs upp och revideras under programperioden så att du kan skapa det bästa upplägget utifrån dina förutsättningar och verksamhetens behov. Du har en erfaren mentor som stöd och bollplank. Traineeprogrammet pågår under 12 månader och din vardag består av utbildningar, praktiska övningar och workshops, parallellt med att du jobbar i teamet. Programmets upplägg är noga framtaget för att du ska ha den bästa starten på din karriär. Självklart inleds programmet med en kick-off. Läs mer på  Skatteverkets traineeprogram | Skatteverket.\nDu kommer primärt att utveckla med Red Hat OpenShift (OCP) som målmiljö. För versionshantering används Git och GitHub. För back-end används Java/Spring Boot och för front-end används bl a Angular och React. Integrationsområdet utvecklar i en miljö som består av Mulesoft, ActiveMQ, REST- och SOAP-baserade API:er. Vissa applikationer körs i RedHat Enterprise Linux (RHEL7) med Oracle produktfamilj, databas, applikationsserver och processmotor. \nSom trainee och javautvecklare får du använda din problemlösningsförmåga till att skapa system som underlättar vardagen för många. På vår stora IT-avdelning med nära 1900 kollegor har du möjlighet att utvecklas samtidigt som du bidrar till samhällsnyttan. Du har flexibel arbetstid och det är en självklarhet för oss att du ska ha en balans mellan arbete och fritid. \nSkatteverkets it-avdelning arbetar aktivt för att främja en inkluderande arbetsplats som präglas av jämställdhet och mångfald där alla medarbetare får lika möjligheter att bidra och utvecklas. Läs mer på  Jobba med it hos oss | Skatteverket.\nDu tillhör It-utvecklingsenhet företagsbeskattning, med placering i Sundbyberg.  \nOm dig \nFör att göra ett bra jobb och trivas hos oss på Skatteverket behöver du vara lyhörd, tänka nytt och ta ansvar. Du ska också leva upp till vår medarbetarpolicy. \nI det här jobbet ska du: \nvara en teamspelare och se till både gruppens och din egen prestation \nta egna initiativ, tänka nytt och föreslå lösningar \nkunna analysera informationsflöden, se samband, mönster och avgränsa  \nvara målfokuserad och ha förmågan att driva din egen och verksamhetens utveckling framåt \nuttrycka dig väl i tal och skrift på svenska.\n\nDu ska även ha: \nen pågående eller nyligen avslutad relevant utbildning inom it som civilingenjör, högskoleingenjör eller med inriktning systemvetenskap/datavetenskap (minst 180 hp) med examen från år 2025 eller framåt, dock senast augusti 2027 (OBS, YH-utbildning eller motsvarande godtas ej). \nrelevant erfarenhet av systemutveckling i programmeringsspråket Java från studietiden (minst 30 hp)\n\nBra att veta\nAnställningen är tillsvidare och inleds med provanställning i sex månader.\nVar noga när du besvarar frågorna i slutet av din ansökan, eftersom svaren ligger till grund för det första urvalet. För att kunna gå vidare i rekryteringsprocessen måste du också ha bifogat underlag som styrker din utbildning senast sista ansökningsdag.\nAnsvariga kontaktpersoner har begränsad tillgänglighet under semesterperioden. Om du önskar komma i kontakt med någon av oss, mejla oss gärna så hjälper vi dig vidare så snart vi kan. Intervjuerna planeras att genomföras med start under vecka 10 & 11.\nEn anställning hos oss kan innebära placering i säkerhetsklass. En säkerhetsprövning med registerkontroll enligt säkerhetsskyddslagen (2018:585) kan därför komma att genomföras före beslut om anställning. För en del av våra arbetsuppgifter i säkerhetsklass krävs svenskt medborgarskap.\nPå skatteverket.se/jobb kan du exempelvis läsa om vår samhällsbärande roll, fördelarna med att jobba hos oss och hur det går till när du söker våra jobb.\nNär du ansöker bifogar du ditt cv. Vi använder inte personligt brev i våra rekryteringar och du ska därför inte bifoga det i din ansökan.\nVälkommen med din ansökan!\nSkatteverket har en samhällsbärande roll. Vårt arbete berör alla privatpersoner och företag och genom vårt uppdrag bidrar vi till ett väl fungerande samhälle. Vår utveckling är kunddriven och vi samverkar med andra för att skapa effektiva lösningar. Tillsammans gör vi samhället möjligt.",
+  "posted_at": "2026-12-14T09:34:11+00:00",
+  "deadline": "2027-01-31T23:59:59+00:00",
+  "pay": null,
+  "industry": "",
+  "company_slug": "2021005448",
+  "city": "Sundbyberg",
+  "country": "SE",
+  "type": "Graduate",
+  "mode": "On-site",
+  "level": "M",
+  "min_year": 4,
+  "langs": [
+   "English",
+   "Swedish"
+  ],
+  "skills": [
+   "Git",
+   "React"
+  ],
+  "fields": [
+   "Computer Science"
+  ],
+  "about": "Som trainee hos oss är du med och bygger it-infrastruktur som är en del av grunden för ett fungerande samhälle.",
+  "bullets": [],
+  "enriched": false,
+  "id": "f19d7ff3411c9f2b",
+  "content_hash": "9b466be3a9fe2841",
+  "first_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
+  "is_open": true
+ },
+ "58179c9af02a36cc": {
+  "source": "jobtech",
+  "source_id": "31848129",
+  "company": "Skatteverket",
+  "title": "Trainee DBA Oracle",
+  "url": "https://skatteverket.varbi.com/se/what:job/jobID:989553/type:job/where:125/apply:1",
+  "description": "Som trainee hos oss är du med och bygger it-infrastruktur som är en del av grunden för ett fungerande samhälle. Vi söker dig som är nyexaminerad och vill utvecklas tillsammans med oss. Vi skapar möjligheter och förutsättningar – resten är upp till dig. Var med och gör samhället möjligt!\nOm jobbet \nSom trainee som DBA Oracle ingår du i ett av våra agila utvecklingsteam från dag ett. I nära samverkan med verksamheten levererar teamen färdiga lösningar som förenklar för miljontals privatpersoner och företag. Våra system bidrar till ett väl fungerande samhälle genom att skapa förutsättningar för bland annat beskattning, folkbokföring, demokratiska val, brottsbekämpning och internationella samarbeten.\nSkatteverkets it-traineeprogram är inne på sitt sjätte år och vi planerar nu för nästa start! Under programmet får du kunskap om Skatteverkets verksamhet och bygger på din erfarenhet. Du har en individuell utvecklingsplan som följs upp och revideras under programperioden så att du kan skapa det bästa upplägget utifrån dina förutsättningar och verksamhetens behov. Du har en erfaren mentor som stöd och bollplank. Traineeprogrammet pågår under 12 månader och din vardag består av utbildningar, praktiska övningar och workshops, parallellt med att du jobbar i teamet. Programmets upplägg är noga framtaget för att du ska ha den bästa starten på din karriär. Självklart inleds programmet med en kick-off. Läs mer på Skatteverkets traineeprogram | Skatteverket.\nSom trainee inom DBA Oracle får du använda din problemlösningsförmåga till att skapa system som underlättar vardagen för många. Många av Sveriges viktigaste offentliga system finns på vår databasplattform, som vi förvaltar och vidareutvecklar. De närmaste åren ska vi modernisera plattformen, och just nu utvärderar vi olika lösningar. På vår stora it-avdelning med nära 1900 kollegor har du möjlighet att utvecklas samtidigt som du bidrar till samhällsnyttan. Du har flexibel arbetstid och det är en självklarhet för oss att du ska ha en balans mellan arbete och fritid.\nSkatteverkets it-avdelning arbetar aktivt för att främja en inkluderande arbetsplats som präglas av jämställdhet och mångfald där alla medarbetare får lika möjligheter att bidra och utvecklas. Läs mer på Jobba med it hos oss \nDu tillhör databas- och loggplattformssektionen inom Skatteverkets tekniska tjänsteenhet på it-avdelningen, med placering i Sundbyberg.\nOm dig\nFör att göra ett bra jobb och trivas hos oss på Skatteverket behöver du vara lyhörd, tänka nytt och ta ansvar. Du ska också leva upp till vår medarbetarpolicy.\nI det här jobbet ska du:\nvara en teamspelare och se till både gruppens och din egen prestation\nta egna initiativ, tänka nytt och föreslå lösningar\nkunna analysera informationsflöden, se samband, mönster och göra avgränsningar\nvara målfokuserad och ha förmågan att driva din egen och verksamhetens utveckling framåt\nuttrycka dig väl i tal och skrift på svenska.\n\nDu ska även ha:\nen pågående eller nyligen avslutad relevant utbildning inom datateknik, it-infrastruktur, systemvetenskap eller liknande (minst 180 hp) från högskola eller universitet med examen från år 2025 eller framåt, dock senast augusti 2027 (OBS, YH-utbildning eller motsvarande godtas ej)\nerfarenhet av systemutveckling eller skriptprogrammering från studietiden \nerfarenhet av kurser eller projekt inom databaser.\n\nBra att veta\nAnställningen är tillsvidare och inleds med provanställning i sex månader.\nVar noga när du besvarar frågorna i slutet av din ansökan, eftersom svaren ligger till grund för det första urvalet. För att kunna gå vidare i rekryteringsprocessen måste du också ha bifogat underlag som styrker din utbildning senast sista ansökningsdag.\nAnsvariga kontaktpersoner har begränsad tillgänglighet under semesterperioden 23 december- 12 januari. Om du önskar komma i kontakt med någon av oss, mejla oss gärna så hjälper vi dig vidare så snart vi kan. Intervjuerna planeras att genomföras med start under vecka 10 & 11.\nEn anställning hos oss kan innebära placering i säkerhetsklass. En säkerhetsprövning med registerkontroll enligt säkerhetsskyddslagen (2018:585) kan därför komma att genomföras före beslut om anställning. För en del av våra arbetsuppgifter i säkerhetsklass krävs svenskt medborgarskap.\nPå skatteverket.se/jobb kan du exempelvis läsa om vår samhällsbärande roll, fördelarna med att jobba hos oss och hur det går till när du söker våra jobb.\nNär du ansöker bifogar du ditt cv. Vi använder inte personligt brev i våra rekryteringar och du ska därför inte bifoga det i din ansökan.\nVälkommen med din ansökan!\nSkatteverket har en samhällsbärande roll. Vårt arbete berör alla privatpersoner och företag och genom vårt uppdrag bidrar vi till ett väl fungerande samhälle. Vår utveckling är kunddriven och vi samverkar med andra för att skapa effektiva lösningar. Tillsammans gör vi samhället möjligt.",
+  "posted_at": "2026-12-14T11:13:43+00:00",
+  "deadline": "2027-01-31T23:59:59+00:00",
+  "pay": null,
+  "industry": "",
+  "company_slug": "2021005448",
+  "city": "Sundbyberg",
+  "country": "SE",
+  "type": "Graduate",
+  "mode": "On-site",
+  "level": "B",
+  "min_year": 3,
+  "langs": [
+   "English",
+   "Swedish"
+  ],
+  "skills": [],
+  "fields": [
+   "Computer Science"
+  ],
+  "about": "Som trainee hos oss är du med och bygger it-infrastruktur som är en del av grunden för ett fungerande samhälle.",
+  "bullets": [],
+  "enriched": false,
+  "id": "58179c9af02a36cc",
+  "content_hash": "58c513a3edec330b",
+  "first_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
+  "is_open": true
+ },
+ "9aaeb3ac68b0be9d": {
+  "source": "jobtech",
+  "source_id": "31848046",
+  "company": "Skatteverket",
+  "title": "Trainee it-specialist digitalt möte",
+  "url": "https://skatteverket.varbi.com/se/what:job/jobID:989554/type:job/where:125/apply:1",
+  "description": "Som trainee hos oss är du med och bygger it-infrastruktur som är en del av grunden för ett fungerande samhälle. Vi söker dig som är nyexaminerad och vill utvecklas tillsammans med oss. Vi skapar möjligheter och förutsättningar – resten är upp till dig. Var med och gör samhället möjligt!\nOm jobbet \nSom trainee it-specialist inom Digitalt Möte arbetar du med plattformar och tekniska lösningar för digitala möten, mötesrumssystem, webbinarier, streamade livesändningar och digital signage. Arbetet omfattar bland annat konfiguration, integrationer, automatisering och teknisk utveckling med fokus på säkerhet, skalbarhet och tillgänglighet. Du får erfarenhet av hela livscykeln, från utveckling och införande till teknisk förvaltning och vidareutveckling.\nSkatteverkets it-traineeprogram är inne på sitt sjätte år och vi planerar nu för nästa start! Under programmet får du kunskap om Skatteverkets verksamhet och bygger på din erfarenhet. Du har en individuell utvecklingsplan som följs upp och revideras under programperioden så att du kan skapa det bästa upplägget utifrån dina förutsättningar och verksamhetens behov. Du har en erfaren mentor som stöd och bollplank. Traineeprogrammet pågår under 12 månader och din vardag består av utbildningar, praktiska övningar och workshops, parallellt med att du jobbar i teamet. Programmets upplägg är noga framtaget för att du ska ha den bästa starten på din karriär. Självklart inleds programmet med en kick-off. Läs mer på Skatteverkets traineeprogram | Skatteverket.\nSom trainee inom digitalt möte får du använda din problemlösningsförmåga till att skapa system som underlättar vardagen för många. På vår stora it-avdelning med nära 1900 kollegor har du möjlighet att utvecklas samtidigt som du bidrar till samhällsnyttan. Du har flexibel arbetstid och det är en självklarhet för oss att du ska ha en balans mellan arbete och fritid.\nSkatteverkets it-avdelning arbetar aktivt för att främja en inkluderande arbetsplats som präglas av jämställdhet och mångfald där alla medarbetare får lika möjligheter att bidra och utvecklas. Läs mer på Jobba med it hos oss.\nDu tillhör sektionen för digitalt möte inom Skatteverkets tekniks på it-avdelningen, med placering i Sundbyberg.\nOm dig\nFör att göra ett bra jobb och trivas hos oss på Skatteverket behöver du vara lyhörd, tänka nytt och ta ansvar. Du ska också leva upp till vår medarbetarpolicy.\nI det här jobbet ska du:\nvara en teamspelare och se till både gruppens och din egen prestation\nta egna initiativ, tänka nytt och föreslå lösningar\nkunna analysera informationsflöden, se samband, mönster och göra avgränsningar\nvara målfokuserad och ha förmågan att driva din egen och verksamhetens utveckling framåt\nuttrycka dig väl i tal och skrift på svenska.\n\nDu ska även ha:\nen pågående eller nyligen avslutad relevant högskole- eller universitetsutbildning inom exempelvis, datateknik, it-infrastruktur, digitala samarbetsplattformar, audiovisuell teknik eller medieteknik (minst 180 hp) från högskola eller universitet med examen från år 2025 eller framåt, dock senast augusti 2027 (OBS, YH-utbildning eller motsvarande godtas ej)\nkunskaper från din utbildning inom ett eller flera områden såsom datateknik, IT-infrastruktur, digitala samarbetsplattformar, audiovisuell teknik och medieteknik\nett intresse för digital teknik, problemlösning och teknisk utveckling\n\nBra att veta\nAnställningen är tillsvidare och inleds med provanställning i sex månader.\nVar noga när du besvarar frågorna i slutet av din ansökan, eftersom svaren ligger till grund för det första urvalet. För att kunna gå vidare i rekryteringsprocessen måste du också ha bifogat underlag som styrker din utbildning senast sista ansökningsdag.\nAnsvariga kontaktpersoner har begränsad tillgänglighet under semesterperioden 23 december- 12 januari. Om du önskar komma i kontakt med någon av oss, mejla oss gärna så hjälper vi dig vidare så snart vi kan. Intervjuerna planeras att genomföras med start under vecka 10 & 11.\nEn anställning hos oss kan innebära placering i säkerhetsklass. En säkerhetsprövning med registerkontroll enligt säkerhetsskyddslagen (2018:585) kan därför komma att genomföras före beslut om anställning. För en del av våra arbetsuppgifter i säkerhetsklass krävs svenskt medborgarskap.\nPå skatteverket.se/jobb kan du exempelvis läsa om vår samhällsbärande roll, fördelarna med att jobba hos oss och hur det går till när du söker våra jobb.\nNär du ansöker bifogar du ditt cv. Vi använder inte personligt brev i våra rekryteringar och du ska därför inte bifoga det i din ansökan.\nVälkommen med din ansökan!\nSkatteverket har en samhällsbärande roll. Vårt arbete berör alla privatpersoner och företag och genom vårt uppdrag bidrar vi till ett väl fungerande samhälle. Vår utveckling är kunddriven och vi samverkar med andra för att skapa effektiva lösningar. Tillsammans gör vi samhället möjligt.",
+  "posted_at": "2026-12-14T11:07:24+00:00",
+  "deadline": "2027-01-31T23:59:59+00:00",
+  "pay": null,
+  "industry": "",
+  "company_slug": "2021005448",
+  "city": "Sundbyberg",
+  "country": "SE",
+  "type": "Graduate",
+  "mode": "On-site",
+  "level": "B",
+  "min_year": 3,
+  "langs": [
+   "English",
+   "Swedish"
+  ],
+  "skills": [],
+  "fields": [
+   "Computer Science"
+  ],
+  "about": "Som trainee hos oss är du med och bygger it-infrastruktur som är en del av grunden för ett fungerande samhälle.",
+  "bullets": [],
+  "enriched": false,
+  "id": "9aaeb3ac68b0be9d",
+  "content_hash": "c2ccd26994461477",
+  "first_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
+  "is_open": true
+ },
+ "45dd65daa1233e63": {
+  "source": "jobtech",
+  "source_id": "31848042",
+  "company": "Skatteverket",
+  "title": "Trainee Plattformutvecklare övervakning och cybersäkerhet",
+  "url": "https://skatteverket.varbi.com/se/what:job/jobID:987874/type:job/where:125/apply:1",
+  "description": "Som trainee hos oss är du med och bygger it-infrastruktur som är en del av grunden för ett fungerande samhälle. Vi söker dig som är nyexaminerad och vill utvecklas tillsammans med oss. Vi skapar möjligheter och förutsättningar – resten är upp till dig. Upptäck ett mångsidigt uppdrag!\nOm jobbet \nSom trainee inom plattformsutveckling ingår du i ett av våra agila utvecklingsteam från dag ett. I nära samverkan med verksamheten levererar teamen färdiga lösningar som förenklar för miljontals privatpersoner och företag. Våra system bidrar till ett väl fungerande samhälle genom att skapa förutsättningar för bland annat beskattning, folkbokföring, demokratiska val, brottsbekämpning och internationella samarbeten.\nSkatteverkets it-traineeprogram är inne på sitt sjätte år och vi planerar nu för nästa start. Under programmet får du kunskap om Skatteverkets verksamhet och bygger på din erfarenhet. Du har en individuell utvecklingsplan som följs upp och revideras under programperioden så att du kan skapa det bästa upplägget utifrån dina förutsättningar och verksamhetens behov. Du har en erfaren mentor som stöd och bollplank. Traineeprogrammet pågår under 12 månader och din vardag består av utbildningar, praktiska övningar och workshops, parallellt med att du jobbar i teamet. Programmets upplägg är noga framtaget för att du ska ha den bästa starten på din karriär. Självklart inleds programmet med en kick-off. Läs mer på Skatteverkets traineeprogram | Skatteverket.\nSom plattformsutvecklare inom sårbarhetsskanning och observability ingår du i ett team som utvecklar och förvaltar Skatteverkets plattformar för sårbarhetshantering och central övervakning. Du arbetar tillsammans med erfarna kollegor och får möjlighet att fördjupa dina kunskaper om plattformen och arbetssätten. Du arbetar med uppgifter inom konfiguration, test, felsökning och dokumentation. Tillsammans med teamet utvecklar du dina kunskaper inom datamodellering, skript, API:er, integrationer, automatiserade flöden och teknisk vidareutveckling. Du bidrar också till versionshantering, kvalitetssäkring och uppföljning av plattformens funktion och säkerhet.\nSom trainee inom plattformsutveckling får du använda din problemlösningsförmåga till att skapa system som underlättar vardagen för många. På vår stora it-avdelning med nära 1900 kollegor har du möjlighet att utvecklas samtidigt som du bidrar till samhällsnyttan. Du har flexibel arbetstid och det är en självklarhet för oss att du ska ha en balans mellan arbete och fritid.\nSkatteverkets it-avdelning arbetar aktivt för att främja en inkluderande arbetsplats som präglas av jämställdhet och mångfald där alla medarbetare får lika möjligheter att bidra och utvecklas. Läs mer på Jobba med it hos oss.\nDu tillhör it-insynsverktygsektionen på Skatteverkets tekniska tjänsteenhet (STT) på it-avdelningen, med placering i Sundbyberg. På vår sektion är vi ungefär 10 kollegor.\nOm dig\nFör att göra ett bra jobb och trivas hos oss på Skatteverket behöver du vara lyhörd, tänka nytt och ta ansvar. Du ska också leva upp till vår medarbetarpolicy.\nI det här jobbet ska du:\nvara en teamspelare och se till både gruppens och din egen prestation\nta egna initiativ, tänka nytt och föreslå lösningar\nkunna analysera informationsflöden, se samband, mönster och avgränsa \nvara målfokuserad och ha förmågan att driva din egen och verksamhetens utveckling framåt\nuttrycka dig väl i tal och skrift på svenska.\n\nDu ska även ha:\nen pågående eller nyligen avslutad relevant utbildning inom it (minst 180 hp) från högskola eller universitet med examen från år 2025 eller framåt, dock senast augusti 2027 (OBS, YH-utbildning eller motsvarande godtas ej)\nrelevant erfarenhet av systemutveckling från studietiden \ngrundläggande kunskap och relevant erfarenhet av DevOps och CI/CD. \n\nDet är önskvärt att du har relevant erfarenhet av Linux eller serverbaserade miljöer. Det är även önskvärt att du har relevant erfarenhet av Python och/eller automatiseringsverktyg som till exempel Ansible eller motsvarande. Relevant erfarenhet av cybersäkerhet från studietiden är även det önskvärt.\nBra att veta\nAnställningen är tillsvidare och kan inledas med provanställning i sex månader.\nVar noga när du besvarar frågorna i slutet av din ansökan, eftersom svaren ligger till grund för det första urvalet. För att kunna gå vidare i rekryteringsprocessen måste du också ha bifogat underlag som styrker din utbildning senast sista ansökningsdag.\nAnsvariga kontaktpersoner har begränsad tillgänglighet under semesterperioden 22/12-7/1. Om du önskar komma i kontakt med någon av oss, mejla oss gärna så hjälper vi dig vidare så snart vi kan. Intervjuerna planeras att genomföras med start under vecka 10 & 11.\nEn anställning hos oss kan innebära placering i säkerhetsklass. En säkerhetsprövning med registerkontroll enligt säkerhetsskyddslagen (2018:585) kan därför komma att genomföras före beslut om anställning. För en del av våra arbetsuppgifter i säkerhetsklass krävs svenskt medborgarskap.\nPå skatteverket.se/jobb kan du exempelvis läsa om vår samhällsbärande roll, fördelarna med att jobba hos oss och hur det går till när du söker våra jobb.\nNär du ansöker bifogar du ditt cv. Vi använder inte personligt brev i våra rekryteringar och du ska därför inte bifoga det i din ansökan.\nVälkommen med din ansökan!\nSkatteverket har en samhällsbärande roll. Vårt arbete berör alla privatpersoner och företag och genom vårt uppdrag bidrar vi till ett väl fungerande samhälle. Vår utveckling är kunddriven och vi samverkar med andra för att skapa effektiva lösningar. Tillsammans gör vi samhället möjligt.",
+  "posted_at": "2026-12-14T11:06:46+00:00",
+  "deadline": "2027-01-31T23:59:59+00:00",
+  "pay": null,
+  "industry": "",
+  "company_slug": "2021005448",
+  "city": "Sundbyberg",
+  "country": "SE",
+  "type": "Graduate",
+  "mode": "On-site",
+  "level": "B",
+  "min_year": 3,
+  "langs": [
+   "English",
+   "Swedish"
+  ],
+  "skills": [
+   "Python"
+  ],
+  "fields": [
+   "Computer Science"
+  ],
+  "about": "Som trainee hos oss är du med och bygger it-infrastruktur som är en del av grunden för ett fungerande samhälle.",
+  "bullets": [],
+  "enriched": false,
+  "id": "45dd65daa1233e63",
+  "content_hash": "44dcdcb96a081952",
+  "first_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
+  "is_open": true
+ },
+ "b39112d42589ab53": {
+  "source": "jobtech",
+  "source_id": "31850382",
+  "company": "Geely Technology Europe AB",
+  "title": "Design Internship - Lynk & Co Design",
+  "url": "https://geelydesigncenter.teamtailor.com/jobs/8856448-design-internship-lynk-co-design/applications/new?promotion=2342808-arbetsformedlingen",
+  "description": "Lynk & Co Design seeks creative design interns for a 6-month placement at the Geely Design Center Gothenburg. Join a leading automotive design studio and help shape future mobility.\nWe offer three internships: Exterior Design, Interior Design and Brand Experience Design.\nAbout the Studio & Our Design Team\nLocated in Gothenburg, Sweden, the Geely Design Center is home to multiple international automotive and mobility brands. Our international team works across exterior and interior design, CMF, digital and brand experience, visualization, and strategy.\nOur studio culture is collaborative, open, and creative. Interns are active members of the team, contributing ideas to projects ranging from future mobility research and advanced concepts to production-focused design development.\nWhat We Look for in an Intern\nWe are looking for curious, passionate, and self-driven creatives who bring fresh perspectives to our studio.\nAs an intern, you should have:\n\nA strong interest in mobility, design, culture, and future user experiences\n\n\nThe ability to translate ideas into compelling design proposals\n\n\nA collaborative mindset and strong communication skills\n\n\nCuriosity, initiative, and motivation to learn\n\n\nConfidence in exploring new tools, methods, and creative workflows\n\n\nMost importantly, we value individuals eager to grow, challenge themselves, and contribute to our creative culture.\nYour Background\nWe welcome applications from students currently enrolled in, or recently graduated from, design-related programs.\nYou should have:\n\nA background in Transportation, Industrial, Product, Interaction, Interior Design, or a related creative discipline\n\n\nStrong visual storytelling and concept development skills\n\n\nProficiency in relevant creative software and digital workflows\n\n\nA portfolio demonstrating your creative thinking, design process, and final outcomes\n\n\nExcellent written and verbal English communication skills\n\n\nExperience with Blender, Alias, VRED, Unreal Engine, Figma, Adobe Creative Suite, VR workflows, AI-supported creative tools, or similar software is a plus. \nDepartment-Specific Role DescriptionExterior Design Internship\nAs part of the Exterior Design team, you will help shape the next generation of Lynk & Co vehicles through innovative and emotionally engaging design concepts. Working alongside experienced designers, you will contribute throughout the creative process, from research and ideation to concept development, refinement, and visualization.\nYou should ideally have:\n\nCurrent enrolment/ freshly graduated in a Bachelor's or Master's programme in Transportation Design, Automotive Design, or a related discipline\n\n\nStrong sketching, rendering, and visual storytelling skills\n\n\nA solid understanding of automotive proportions, volumes, surfacing, and design language\n\n\nStrong conceptual thinking and the ability to develop compelling 2D and 3D proposals\n\n\nCuriosity for emerging design trends, technologies, and future mobility\n\n\nA collaborative mindset and confidence to contribute within an international creative team\n\n\nExperience with tools such as Photoshop, Blender, Alias, VRED, and KeyShot\n\n\nDuring your internship, you will also have the opportunity to develop a personal design project inspired by the Lynk & Co design philosophy, supported through mentorship and regular design reviews.\nInterior Design Internship\nWe're looking for a creative and curious Interior Design Intern to help shape future mobility experiences through innovative, user-focused interior concepts. You will contribute to research, ideation, and design development, bringing ideas to life through strong 2D and 3D visualization skills.\nThe ideal candidate combines a passion for design with strong conceptual thinking, a collaborative mindset, and a willingness to explore new tools and workflows. Experience with Blender, VR modelling, or other visualization software is a plus.\nBrand Experience Design Internship\nWe're looking for a creative and curious Design Intern to help shape the future image of the Lynk & Co brand. You'll contribute to research, ideation, and the creation of design concepts across both interior and exterior design, bringing ideas to life through compelling storytelling and strong 2D and 3D visualization skills.\nThe ideal candidate combines a passion for design with a collaborative mindset, a willingness to learn, and the confidence to share and develop ideas within a multidisciplinary team. Experience with tools such as Blender, VR modelling, motion design, or other visualization software is a plus.\nInternship Details\n\nDuration: 6 months\n\n\nStart Date: March 2027\n\n\nLocation: Geely Design Center Gothenburg, Sweden\n\n\nApplication Deadline: January 6, 2027\n\n\nApplications are reviewed on an ongoing basis; apply early. Only applications with a portfolio are accepted.\nWe look forward to seeing your work and learning about your creative journey. Bring your ideas and ambition to help shape future mobility.\nFor more information please contact:\nRobin Wöhr, Senior Lead, Design Talents & Creative Collaborations\n+46 76 127 15 91, for questions about the position or recruitment process.\nDue to GDPR, applications and CVs must be submitted through the recruitment system, not by email or other channels.\nThe corporate language is English.",
+  "posted_at": "2026-12-14T15:38:22+00:00",
+  "deadline": "2027-06-12T23:59:59+00:00",
+  "pay": null,
+  "industry": "",
+  "company_slug": "5569227639",
+  "city": "Göteborg",
+  "country": "SE",
+  "type": "Internship",
+  "mode": "On-site",
+  "level": "B",
+  "min_year": 2,
+  "langs": [
+   "English"
+  ],
+  "skills": [
+   "Data visualisation",
+   "Figma",
+   "Excel modelling"
+  ],
+  "fields": [
+   "Computer Science",
+   "Design"
+  ],
+  "about": "As part of the Exterior Design team, you will help shape the next generation of Lynk & Co vehicles through innovative and emotionally engaging design concepts.",
+  "bullets": [],
+  "enriched": false,
+  "id": "b39112d42589ab53",
+  "content_hash": "fea399ab9a001a6e",
+  "first_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-14T20:12:33+00:00",
   "is_open": true
  }
 }
