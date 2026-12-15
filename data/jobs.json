@@ -4862,7 +4862,7 @@
   "id": "bc568d7d093379ea",
   "content_hash": "98e42f524c9c4b25",
   "first_seen": "2026-11-03T11:28:02+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "ffe2c2c0478a0b1d": {
@@ -5511,7 +5511,7 @@
   "id": "453b92707c1ce553",
   "content_hash": "518aa941ac5e4e5d",
   "first_seen": "2026-11-09T12:19:08+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "6d98ce56bedf8ed1": {
@@ -5552,7 +5552,7 @@
   "id": "6d98ce56bedf8ed1",
   "content_hash": "7bc546d99a38142f",
   "first_seen": "2026-11-09T12:19:08+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "5d99e6ba89f83f4f": {
@@ -5894,7 +5894,7 @@
   "id": "d0abdf58c186ff21",
   "content_hash": "295952901dfbf969",
   "first_seen": "2026-11-13T11:42:30+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "b4ab5f10559e385d": {
@@ -6165,7 +6165,7 @@
   "id": "fd913ed6d7b97824",
   "content_hash": "cdc1b802b2eaaa5f",
   "first_seen": "2026-11-17T12:37:22+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "924abc7b9786b07c": {
@@ -6202,7 +6202,7 @@
   "content_hash": "b87df2f818fa1ad8",
   "first_seen": "2026-11-17T12:37:22+00:00",
   "last_seen": "2026-12-14T20:12:33+00:00",
-  "is_open": true
+  "is_open": false
  },
  "d6621e5606af3813": {
   "source": "jobtech",
@@ -6239,7 +6239,7 @@
   "id": "d6621e5606af3813",
   "content_hash": "c505539abaf379c7",
   "first_seen": "2026-11-17T12:37:22+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "5f91f1e5424be53c": {
@@ -6279,7 +6279,7 @@
   "id": "5f91f1e5424be53c",
   "content_hash": "8e1d38c9f38ee431",
   "first_seen": "2026-11-17T12:37:22+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "af0d1de536c28f65": {
@@ -6455,7 +6455,7 @@
   "id": "dde2a01c4a49038b",
   "content_hash": "039db988a2d043ec",
   "first_seen": "2026-11-18T12:28:41+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "8014b0b2d65657b2": {
@@ -6651,7 +6651,7 @@
   "id": "37d284445b42d743",
   "content_hash": "fa2cc18440795a7c",
   "first_seen": "2026-11-20T12:19:48+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "39a2b918f497ce2d": {
@@ -6687,7 +6687,7 @@
   "id": "39a2b918f497ce2d",
   "content_hash": "7bdfcf0d0193b36e",
   "first_seen": "2026-11-20T12:19:48+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "c590763287b92f50": {
@@ -6724,7 +6724,7 @@
   "id": "c590763287b92f50",
   "content_hash": "e9b32da108287049",
   "first_seen": "2026-11-20T12:19:48+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "52846802da98c8fa": {
@@ -6762,7 +6762,7 @@
   "id": "52846802da98c8fa",
   "content_hash": "06923c520e57f82b",
   "first_seen": "2026-11-20T12:19:48+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "bbe9d7f5168b4531": {
@@ -6950,7 +6950,7 @@
   "id": "a743452af3eca8b6",
   "content_hash": "59ead969f676aa30",
   "first_seen": "2026-11-26T13:21:27+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "f844086a47e6a522": {
@@ -7088,7 +7088,7 @@
   "id": "cfeb211dd8737d47",
   "content_hash": "90dd842fa11cb177",
   "first_seen": "2026-11-30T14:42:56+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "ff1bde4f3084b54a": {
@@ -7158,7 +7158,7 @@
   "id": "ef0dcb9d2f737148",
   "content_hash": "a3c3eaafb4dffdfe",
   "first_seen": "2026-12-01T22:03:10+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "064d970bd3baed54": {
@@ -7193,7 +7193,7 @@
   "id": "064d970bd3baed54",
   "content_hash": "fbbb0aa2c05fc31c",
   "first_seen": "2026-12-01T22:03:10+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "d9a9a69ac0008037": {
@@ -7230,7 +7230,7 @@
   "id": "d9a9a69ac0008037",
   "content_hash": "5a5d5c03a2ecd75b",
   "first_seen": "2026-12-01T22:03:10+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "ef78c15ef7d9dfd5": {
@@ -7267,7 +7267,7 @@
   "id": "ef78c15ef7d9dfd5",
   "content_hash": "1755444b306b6488",
   "first_seen": "2026-12-01T22:03:10+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "bc14f3f03a31af75": {
@@ -7409,7 +7409,7 @@
   "id": "e25e76b6fecd4803",
   "content_hash": "06af26967b41ba8f",
   "first_seen": "2026-12-03T03:18:00+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "e0af0a91a9a911ed": {
@@ -7444,7 +7444,7 @@
   "id": "e0af0a91a9a911ed",
   "content_hash": "d2839891bbcb4201",
   "first_seen": "2026-12-04T04:53:58+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "7d04e82fe51c88ea": {
@@ -7530,7 +7530,7 @@
   "id": "f9a6e204df7c9c0e",
   "content_hash": "112e81219aaa8169",
   "first_seen": "2026-12-08T15:00:54+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "52a7f52fde1c2798": {
@@ -7565,7 +7565,7 @@
   "id": "52a7f52fde1c2798",
   "content_hash": "f6aa0a627969ce8d",
   "first_seen": "2026-12-08T15:00:54+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "6bd16ad8e37c3840": {
@@ -7603,7 +7603,7 @@
   "id": "6bd16ad8e37c3840",
   "content_hash": "fa1436769d4aa044",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "20fdfc9c4bd036f9": {
@@ -7641,7 +7641,7 @@
   "id": "20fdfc9c4bd036f9",
   "content_hash": "e54a3a1ce17e4533",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "313e654bb2e2f694": {
@@ -7679,7 +7679,7 @@
   "id": "313e654bb2e2f694",
   "content_hash": "68995332eb761636",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "bfc7b2cbc9765f89": {
@@ -7718,7 +7718,7 @@
   "id": "bfc7b2cbc9765f89",
   "content_hash": "1a193bd143a2f589",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "f19d7ff3411c9f2b": {
@@ -7756,7 +7756,7 @@
   "id": "f19d7ff3411c9f2b",
   "content_hash": "9b466be3a9fe2841",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "58179c9af02a36cc": {
@@ -7791,7 +7791,7 @@
   "id": "58179c9af02a36cc",
   "content_hash": "58c513a3edec330b",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "9aaeb3ac68b0be9d": {
@@ -7826,7 +7826,7 @@
   "id": "9aaeb3ac68b0be9d",
   "content_hash": "c2ccd26994461477",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "45dd65daa1233e63": {
@@ -7863,7 +7863,7 @@
   "id": "45dd65daa1233e63",
   "content_hash": "44dcdcb96a081952",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  },
  "b39112d42589ab53": {
@@ -7902,7 +7902,84 @@
   "id": "b39112d42589ab53",
   "content_hash": "fea399ab9a001a6e",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-14T20:12:33+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
+  "is_open": true
+ },
+ "8249cde1fa55a53e": {
+  "source": "jobtech",
+  "source_id": "31853465",
+  "company": "Toyota Material Handling Europe AB",
+  "title": "Sommarjobb tjänstemän",
+  "url": "https://www.aplitrak.com/?adid=VE1ITVMuNjI4MTguMTM3NjVAdG95b3RhbWhlbWVhLmFwbGl0cmFrLmNvbQ",
+  "description": "Sommarjobb inom flera kompetensområden hos Toyota\n\nVill du bli en del av Toyota och arbeta i en dynamisk och innovativ arbetsplats? Vi på Toyota utvecklar och producerar truckar och materialhanteringslösningar i världsklass. Vi erbjuder nu utvecklande och meningsfulla sommarjobb inom tjänstemannaområdet som ger dig värdefull erfarenhet.\nEtt sommarjobb som gör skillnad för din framtid\nVarje sommar erbjuder vi sommarjobb inom flera kompetensområden som till exempel produktion, ekonomi, kvalitet och produkt- och mjukvaruutveckling. Då vi kan erbjuda en stor variation av tjänster har vi möjligheter för de flesta studenter från gymnasiet till universitet och högskola. Genom sommarjobb kan du som blivande medarbetare få en större förståelse för logistik och produkter, våra kundkrav samt vår arbetsplatskultur. Vi erbjuder dig att få arbeta i en dynamisk och innovativ arbetsmiljö med stöd och handledning från erfarna kollegor.\nJust nu söker vi drivna och engagerade sommarvikarier för olika tjänstemannaroller. Hos oss får du chansen att arbeta inom flera av våra avdelningar, bland annat inom:\nProduktutveckling inom mekanik och mjukvara\nProjektledning: stödja pågående projekt, från planering till genomförande.\nProduktion och planering: analysera och förbättra processer för att optimera flöden.\nKvalitet och miljö: bidra till att utveckla hållbara och effektiva arbetssätt.\nAdministrativt stöd: hantera dokumentation, dataanalys och andra administrativa uppgifter.\nLogistik, orderbokning samt materialplanering\n\nAnge i din ansökan vilket område eller avdelning du är mest intresserad av. För att vi ska kunna göra den bästa matchningen ber vi dig vara tydlig med vilka intressen, kompetenser och erfarenheter du har.\nVi söker dig som:\nStuderar på högskola, universitet eller yrkeshögskola inom teknik, ekonomi, logistik, miljö eller liknande.\nÄr en problemlösare med ett analytiskt sinne.\nHar god kommunikationsförmåga och trivs med att samarbeta.\nÄr nyfiken och vill lära dig mer om industriell verksamhet.\nSer det som en självklarhet att alltid vara kvalitetsmedveten, nyfiken och engagerad.\nHar goda kunskaper i svenska och engelska.\n\nVilka är Toyota Material Handling Europe?\n\nToyota Material Handling Europe är världsledande inom materialhantering och vi gör stora investeringar för att möta framtidens behov. På vår site i Mjölby arbetar 3000 medarbetare med materialhantering från utvecklingskoncept till producerat fordon. Vår produktrange går från manuella handtruckar till självkörande fordon och innovativa energilösningar. \nDin framtid på Toyota Material Handling Europe\n\nHos oss blir du en del av en trygg, inkluderande och framåtsträvande arbetsplats där respekt, samarbete och utveckling står i fokus. Vi erbjuder en hållbar vardag med flextid, möjlighet till distansarbete beroende på tjänstens förutsättningar, gym och gruppträning samt friskvårdsbidrag. Som anställd omfattas du av kollektivavtal och får tillgång till förmåner såsom försäkringar, bonus, föräldralön och löneväxling.\nVälkommen med din ansökan\nTycker du att sommarjobbet verkar intressant? Vi ser fram emot din ansökan senast 12 januari 2027. Eftersom vi arbetar med löpande urval rekommenderar vi att du skickar in din ansökan så snart som möjligt.\nSökande med skyddad identitet är välkomna att kontakta HR för information om hur ansökan kan hanteras på ett säkert sätt.\nKontakta gärna våra medarbetare för mer information\nJonna Liljenkvist, People Partner, 072 200 07 26, Jonna.Liljenkvist@toyota-industries.eu\n\n\nInstagram: ToyotaMHsweden\nLinkedin: Toyota Material Handling Manufacturering Sweden AB\n#MS",
+  "posted_at": "2026-12-15T10:56:20+00:00",
+  "deadline": "2027-01-12T23:59:59+00:00",
+  "pay": null,
+  "industry": "",
+  "company_slug": "5564919537",
+  "city": "Mjölby",
+  "country": "SE",
+  "type": "Summer job",
+  "mode": "On-site",
+  "level": "B",
+  "min_year": 2,
+  "langs": [
+   "English",
+   "Swedish"
+  ],
+  "skills": [],
+  "fields": [
+   "Mechanical Engineering",
+   "Economics & Business"
+  ],
+  "about": "",
+  "bullets": [],
+  "enriched": false,
+  "id": "8249cde1fa55a53e",
+  "content_hash": "8bc0877d104f433c",
+  "first_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
+  "is_open": true
+ },
+ "7557d0576829d69d": {
+  "source": "jobtech",
+  "source_id": "31855196",
+  "company": "WeeDoo Works AB",
+  "title": "Löneadministratör - praktik med möjlighet till anställning",
+  "url": "https://weedoo.nu/lediga-jobb/loneadministrator-praktik-med-mojlighet-till-anstallning-65b1580325",
+  "description": "Vill du vara med från början och bygga något som kan bli stort?\nOm WeeDoo\nWeeDoo Works AB är ett nystartat tjänste- och bemanningsföretag med stora ambitioner och en tydlig tillväxtstrategi.\nVi hjälper företag och privatpersoner att få jobbet gjort genom att matcha rätt person med rätt uppdrag, vid rätt tillfälle.\nMed moderna digitala lösningar, effektiva arbetsprocesser och ett starkt fokus på människor bygger vi en verksamhet som ska kunna växa såväl nationellt som internationellt.\nNu söker vi dig som vill utvecklas inom löneadministration och samtidigt vara med och bygga upp en av företagets viktigaste funktioner.\nOm rollen\nSom praktikant inom löneadministration hos WeeDoo får du en central roll i uppbyggnaden av våra administrativa processer.\nDu kommer att arbeta nära företagsledningen och under handledning successivt utveckla dina kunskaper inom hela löneprocessen, från tidrapportering till färdig lön och uppföljning.\nEftersom vi befinner oss i en uppbyggnadsfas får du också möjlighet att påverka hur vi arbetar, utveckla rutiner och bidra till att skapa effektiva och skalbara lösningar för framtiden.\nVår ambition är att praktiken ska kunna övergå i en anställning för rätt person, förutsatt att verksamhetens utveckling medger det.\nDina arbetsuppgifter\n- Samla in, granska och registrera löneunderlag.\n- Kontrollera tidrapporter och arbetade timmar.\n- Medverka vid löneberedning, löneutbetalningar och avstämningar.\n- Hantera underlag för frånvaro, semester, sjuklön och föräldraledighet.\n- Medverka vid rapportering till myndigheter, försäkrings- och pensionsbolag.\n- Besvara lönerelaterade frågor från medarbetare och arbetsledning.\n- Bidra till att säkerställa att gällande lagar, avtal och interna riktlinjer följs.\n- Utveckla och dokumentera rutiner för löneadministration.\n- Identifiera möjligheter till digitalisering, automatisering och effektivisering.\n- Bidra till utvecklingen av samspelet mellan våra digitala verksamhetssystem och lönehanteringen.\nFakturering och ekonomiadministration\n- Sammanställa och kvalitetssäkra faktureringsunderlag.\n- Upprätta och skicka kundfakturor till företag och privatpersoner.\n- Kontrollera avtalade priser, arbetade timmar och eventuella tillägg.\n- Hantera underlag för ROT- och RUT-avdrag.\n- Följa upp kundbetalningar och hantera betalningspåminnelser.\n- Hantera fakturafrågor, korrigeringar och kreditfakturor.\n- Genomföra avstämningar mellan utförda uppdrag, löneunderlag och kundfakturering.\n- Medverka vid ekonomisk uppföljning och lönsamhetsanalyser.\nArbetsuppgifterna och ansvaret utvecklas i takt med din kompetens och verksamhetens tillväxt.\nVem är du?\nDu har en relevant utbildning inom löneadministration och vill nu omsätta dina kunskaper i praktiken.\nDu trivs i en miljö där beslutsvägarna är korta, där egna initiativ uppskattas och där du får möjlighet att påverka din egen utveckling.\nDu tycker om ordning och struktur, har ett naturligt sinne för siffror och förstår betydelsen av att varje medarbetare får rätt lön i rätt tid.\nNär du upptäcker ett problem tar du reda på varför det har uppstått och funderar på hur det kan undvikas i framtiden.\nHos oss värdesätter vi människor som tänker själva, tar ansvar och får saker gjorda.\nVi söker dig som har\n- Eftergymnasial utbildning inom löneadministration, exempelvis YH-utbildning eller motsvarande.\n- Grundläggande kunskaper inom svensk lönehantering.\n- Grundläggande kunskaper inom arbetsrätt, semesterlagstiftning och kollektivavtal.\n- Goda kunskaper i Excel eller motsvarande kalkylprogram.\n- God systemvana och ett intresse för digitala arbetsverktyg.\n- Mycket goda kunskaper i svenska, i såväl tal som skrift.\nDet är meriterande om du har\n- Praktisk erfarenhet av löneadministration genom tidigare anställning.\n- Erfarenhet av Fortnox, Visma, Hogia eller motsvarande lönesystem.\n- Kunskaper inom ekonomi och bokföring.\n- Erfarenhet av timbaserade anställningar och varierande arbetstider.\n- Erfarenhet från bemannings- eller tjänstesektorn.\n- Intresse för AI, automatisering och digital verksamhetsutveckling.\n- Goda kunskaper i engelska.\nDina personliga egenskaper\nVi lägger stor vikt vid vem du är som person.\nVi tror att du är\n- Noggrann. Du förstår att även små detaljer kan få stora konsekvenser.\n- Ansvarstagande. Du följer upp och slutför det du påbörjar.\n- Initiativrik. Du ser vad som behöver göras och tar egna initiativ.\n- Strukturerad. Du skapar ordning och arbetar metodiskt.\n- Lösningsorienterad. Du ser möjligheter till förbättring.\n- Pålitlig. Du hanterar känslig information med integritet och diskretion.\n- Nyfiken. Du vill förstå, utvecklas och lära dig mer.\nVi uppskattar sunt förnuft, prestigelöshet och förmågan att gå från tanke till handling.\nVad erbjuder vi dig?\nHos WeeDoo får du möjlighet att vara med på en företagsresa från ett mycket tidigt skede.\n- Praktisk erfarenhet av hela löneprocessen.\n- Nära samarbete med företagets grundare och ledning.\n- Möjlighet att bygga upp administrativa rutiner från grunden.\n- Insyn i hur ett företag etableras, drivs och utvecklas.\n- En modern och digital arbetsmiljö.\n- Korta beslutsvägar och stort utrymme för egna idéer.\n- Successivt utökat ansvar.\n- Möjlighet till anställning efter avslutad praktik.\n- Möjlighet att på sikt utvecklas till en nyckelperson inom företagets löne- och personaladministration.\nNär WeeDoo växer vill vi att människorna bakom företaget ska få möjlighet att växa med oss.\nAnsökan\nDu ansöker via ansökningsformuläret som du hittar i anslutning till annonsen på vår webbplats www.weedoo.nu.\nBifoga ditt CV och ett kort personligt brev där du berättar vem du är, vad du vill utvecklas inom och varför du vill bli en del av WeeDoo.\nObservera att vi endast tar emot ansökningar via vårt ansökningsformulär. Ansökningar via e-post behandlas inte.\nVi genomför intervjuer löpande och praktikplatsen kan tillsättas innan ansökningstidens slut.\n\n\nVälkommen med din ansökan!\n\n\nWeeDoo Works AB\nwww.weedoo.nu \n\n\nFÅR JOBBET GJORT.",
+  "posted_at": "2026-12-15T14:30:45+00:00",
+  "deadline": "2027-02-26T23:59:59+00:00",
+  "pay": null,
+  "industry": "",
+  "company_slug": "5596114149",
+  "city": "Sollentuna",
+  "country": "SE",
+  "type": "Internship",
+  "mode": "On-site",
+  "level": "B",
+  "min_year": 2,
+  "langs": [
+   "English",
+   "Swedish"
+  ],
+  "skills": [
+   "Excel modelling"
+  ],
+  "fields": [
+   "Economics & Business"
+  ],
+  "about": "Som praktikant inom löneadministration hos WeeDoo får du en central roll i uppbyggnaden av våra administrativa processer.",
+  "bullets": [
+   "Samla in, granska och registrera löneunderlag.",
+   "Kontrollera tidrapporter och arbetade timmar.",
+   "Medverka vid löneberedning, löneutbetalningar och avstämningar."
+  ],
+  "enriched": false,
+  "id": "7557d0576829d69d",
+  "content_hash": "95deb0855683bd01",
+  "first_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-15T23:56:15+00:00",
   "is_open": true
  }
 }
