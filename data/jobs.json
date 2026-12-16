@@ -4862,7 +4862,7 @@
   "id": "bc568d7d093379ea",
   "content_hash": "98e42f524c9c4b25",
   "first_seen": "2026-11-03T11:28:02+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "ffe2c2c0478a0b1d": {
@@ -5511,7 +5511,7 @@
   "id": "453b92707c1ce553",
   "content_hash": "518aa941ac5e4e5d",
   "first_seen": "2026-11-09T12:19:08+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "6d98ce56bedf8ed1": {
@@ -5552,7 +5552,7 @@
   "id": "6d98ce56bedf8ed1",
   "content_hash": "7bc546d99a38142f",
   "first_seen": "2026-11-09T12:19:08+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "5d99e6ba89f83f4f": {
@@ -5894,7 +5894,7 @@
   "id": "d0abdf58c186ff21",
   "content_hash": "295952901dfbf969",
   "first_seen": "2026-11-13T11:42:30+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "b4ab5f10559e385d": {
@@ -6165,7 +6165,7 @@
   "id": "fd913ed6d7b97824",
   "content_hash": "cdc1b802b2eaaa5f",
   "first_seen": "2026-11-17T12:37:22+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "924abc7b9786b07c": {
@@ -6239,7 +6239,7 @@
   "id": "d6621e5606af3813",
   "content_hash": "c505539abaf379c7",
   "first_seen": "2026-11-17T12:37:22+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "5f91f1e5424be53c": {
@@ -6279,7 +6279,7 @@
   "id": "5f91f1e5424be53c",
   "content_hash": "8e1d38c9f38ee431",
   "first_seen": "2026-11-17T12:37:22+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "af0d1de536c28f65": {
@@ -6455,7 +6455,7 @@
   "id": "dde2a01c4a49038b",
   "content_hash": "039db988a2d043ec",
   "first_seen": "2026-11-18T12:28:41+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "8014b0b2d65657b2": {
@@ -6651,7 +6651,7 @@
   "id": "37d284445b42d743",
   "content_hash": "fa2cc18440795a7c",
   "first_seen": "2026-11-20T12:19:48+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "39a2b918f497ce2d": {
@@ -6687,7 +6687,7 @@
   "id": "39a2b918f497ce2d",
   "content_hash": "7bdfcf0d0193b36e",
   "first_seen": "2026-11-20T12:19:48+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "c590763287b92f50": {
@@ -6724,7 +6724,7 @@
   "id": "c590763287b92f50",
   "content_hash": "e9b32da108287049",
   "first_seen": "2026-11-20T12:19:48+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "52846802da98c8fa": {
@@ -6762,7 +6762,7 @@
   "id": "52846802da98c8fa",
   "content_hash": "06923c520e57f82b",
   "first_seen": "2026-11-20T12:19:48+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "bbe9d7f5168b4531": {
@@ -6950,7 +6950,7 @@
   "id": "a743452af3eca8b6",
   "content_hash": "59ead969f676aa30",
   "first_seen": "2026-11-26T13:21:27+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "f844086a47e6a522": {
@@ -7088,7 +7088,7 @@
   "id": "cfeb211dd8737d47",
   "content_hash": "90dd842fa11cb177",
   "first_seen": "2026-11-30T14:42:56+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "ff1bde4f3084b54a": {
@@ -7158,7 +7158,7 @@
   "id": "ef0dcb9d2f737148",
   "content_hash": "a3c3eaafb4dffdfe",
   "first_seen": "2026-12-01T22:03:10+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "064d970bd3baed54": {
@@ -7193,7 +7193,7 @@
   "id": "064d970bd3baed54",
   "content_hash": "fbbb0aa2c05fc31c",
   "first_seen": "2026-12-01T22:03:10+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "d9a9a69ac0008037": {
@@ -7230,7 +7230,7 @@
   "id": "d9a9a69ac0008037",
   "content_hash": "5a5d5c03a2ecd75b",
   "first_seen": "2026-12-01T22:03:10+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "ef78c15ef7d9dfd5": {
@@ -7267,7 +7267,7 @@
   "id": "ef78c15ef7d9dfd5",
   "content_hash": "1755444b306b6488",
   "first_seen": "2026-12-01T22:03:10+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "bc14f3f03a31af75": {
@@ -7409,7 +7409,7 @@
   "id": "e25e76b6fecd4803",
   "content_hash": "06af26967b41ba8f",
   "first_seen": "2026-12-03T03:18:00+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "e0af0a91a9a911ed": {
@@ -7444,7 +7444,7 @@
   "id": "e0af0a91a9a911ed",
   "content_hash": "d2839891bbcb4201",
   "first_seen": "2026-12-04T04:53:58+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "7d04e82fe51c88ea": {
@@ -7530,7 +7530,7 @@
   "id": "f9a6e204df7c9c0e",
   "content_hash": "112e81219aaa8169",
   "first_seen": "2026-12-08T15:00:54+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "52a7f52fde1c2798": {
@@ -7565,7 +7565,7 @@
   "id": "52a7f52fde1c2798",
   "content_hash": "f6aa0a627969ce8d",
   "first_seen": "2026-12-08T15:00:54+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "6bd16ad8e37c3840": {
@@ -7603,7 +7603,7 @@
   "id": "6bd16ad8e37c3840",
   "content_hash": "fa1436769d4aa044",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "20fdfc9c4bd036f9": {
@@ -7641,7 +7641,7 @@
   "id": "20fdfc9c4bd036f9",
   "content_hash": "e54a3a1ce17e4533",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "313e654bb2e2f694": {
@@ -7679,7 +7679,7 @@
   "id": "313e654bb2e2f694",
   "content_hash": "68995332eb761636",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "bfc7b2cbc9765f89": {
@@ -7718,7 +7718,7 @@
   "id": "bfc7b2cbc9765f89",
   "content_hash": "1a193bd143a2f589",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "f19d7ff3411c9f2b": {
@@ -7756,7 +7756,7 @@
   "id": "f19d7ff3411c9f2b",
   "content_hash": "9b466be3a9fe2841",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "58179c9af02a36cc": {
@@ -7791,7 +7791,7 @@
   "id": "58179c9af02a36cc",
   "content_hash": "58c513a3edec330b",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "9aaeb3ac68b0be9d": {
@@ -7826,7 +7826,7 @@
   "id": "9aaeb3ac68b0be9d",
   "content_hash": "c2ccd26994461477",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "45dd65daa1233e63": {
@@ -7863,7 +7863,7 @@
   "id": "45dd65daa1233e63",
   "content_hash": "44dcdcb96a081952",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "b39112d42589ab53": {
@@ -7902,7 +7902,7 @@
   "id": "b39112d42589ab53",
   "content_hash": "fea399ab9a001a6e",
   "first_seen": "2026-12-14T20:12:33+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "8249cde1fa55a53e": {
@@ -7938,7 +7938,7 @@
   "id": "8249cde1fa55a53e",
   "content_hash": "8bc0877d104f433c",
   "first_seen": "2026-12-15T23:56:15+00:00",
-  "last_seen": "2026-12-15T23:56:15+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  },
  "7557d0576829d69d": {
@@ -7980,6 +7980,121 @@
   "content_hash": "95deb0855683bd01",
   "first_seen": "2026-12-15T23:56:15+00:00",
   "last_seen": "2026-12-15T23:56:15+00:00",
+  "is_open": false
+ },
+ "5f9b436eebab38cd": {
+  "source": "greenhouse",
+  "source_id": "8414461",
+  "company": "Wolt",
+  "title": "Software Engineering Summer Internship 2027 (Helsinki)",
+  "url": "https://job-boards.greenhouse.io/wolt/jobs/8414461",
+  "description": "About Wolt \n At Wolt, we create technology that brings joy, simplicity and earnings to the neighborhoods of the world. In 2014 we started with delivery of restaurant food. Now we’re building the delivery of (almost) everything and you’ll find us in over 500 cities in 30 countries around the world. In 2022 we joined forces with DoorDash and together we keep on dreaming big and expanding across the globe.\nWorking at Wolt isn’t always easy, but it’s definitely exciting. Here you’ll learn more, build more, and ship more than in most other companies. You’ll be challenged a lot, but also have a lot of fun on the way. So, if you’re a self-starter with drive and entrepreneurial spirit, this could be the ride of your life. \n About the Role:\n A local café, a courier on the way and a customer ready to start their day. At Wolt, we connect people looking to order food, groceries, and other goods with people interested in selling and delivering them. As a Software Engineering Intern, you’ll join a team building the technology that makes those connections possible. From creating user-friendly experiences to working on the systems behind them, you’ll help develop, maintain and ship products used by customers, merchants and riders.\n This is a full-time internship based at our Helsinki HQ, starting in summer 2027. It’s open to students currently enrolled in higher education.\n Please note that applications will be reviewed in the new year. Thank you for your patience! \n What you’ll be doing: \n You’ll work alongside experienced engineers to solve real problems, with support from a dedicated manager and mentor. Along the way, you’ll build your skills, learn how we develop products at scale and see the impact of your work.\n• Contributing to technical projects with support from your manager, mentor and team.\n• Learning about the systems you work on, from user-friendly product experiences to scalable backend architecture.\n• Developing your engineering skills through feedback, coaching and mentorship.\n• Collaborating with your team to solve problems and contributing to business priorities.\n• Taking part in intern programming, including leadership speaker sessions and social events, both virtually and in person.\n• Sharing what you’ve learned in a final presentation at the end of your internship.\n• Using AI-powered tools to support software development, problem-solving, and learning.\n Our humble expectations: \n We’re looking for strong engineering foundations and curiosity to learn. Here’s what you’ll need to join us and thrive in the role:\n• You’re pursuing a Bachelor’s or Master’s degree in Computer Science or an equivalent field and expect to graduate between autumn 2027 and summer 2028.\n• You have no more than two years of full-time work experience.\n• You have experience working with databases and technologies such as SQL.\n• You have a solid understanding of algorithms and data structures.\n• You’re proficient in at least one object-oriented programming language, such as Python, Java or Kotlin.\n Preferred but not required:\n• Previous software engineering internship experience or equivalent relevant experience.\n• Curiosity about using AI-powered tools, with an understanding of how to evaluate outputs and use these tools responsibly.\n• An ability to analyse and improve the efficiency, scalability and stability of systems.\n• An interest in developing, releasing and running large-scale web applications.\n• Experience with systems monitoring, live deployments or continuous integration.\n• Experience solving real-time technology problems.\n• Experience with service-oriented architecture, writing APIs or designing systems.\n• Participation in technical projects or research, hackathons, conferences, student organisations, teaching assistant roles or other relevant extracurricular activities.\n What’s in it for you \n Working at Wolt isn’t always easy, but it’s definitely exciting. Here you’ll learn more, build more, and ship more than in most other companies. You’ll be challenged a lot, but also have a lot of fun on the way. So, if you’re a self-starter with drive and entrepreneurial spirit, this could be the ride of your life.\n Our Commitment to Diversity and Inclusion \n We’re committed to growing and empowering a more inclusive community within our company, industry, and cities. That’s why we hire and cultivate diverse teams of people from all backgrounds, experiences, and perspectives. We believe that true innovation happens when everyone has room at the table and the tools, resources, and opportunity to excel. \n Beware of recruitment scams: DoorDash, Deliveroo, and Wolt will never ask you to pay money or share sensitive financial information during hiring — learn more about our legitimate recruiting process at Recruitment Scam Awareness - DoorDash .",
+  "posted_at": "2026-12-16T08:56:40-05:00",
+  "deadline": null,
+  "pay": null,
+  "industry": "",
+  "company_slug": "wolt",
+  "city": "Helsinki",
+  "country": "FI",
+  "type": "Summer job",
+  "mode": "On-site",
+  "level": "B",
+  "min_year": 2,
+  "langs": [
+   "English"
+  ],
+  "skills": [
+   "SQL",
+   "Python",
+   "Finance",
+   "Excel modelling"
+  ],
+  "fields": [
+   "Computer Science"
+  ],
+  "about": "Along the way, you’ll build your skills, learn how we develop products at scale and see the impact of your work.",
+  "bullets": [
+   "Contributing to technical projects with support from your manager, mentor and team.",
+   "Learning about the systems you work on, from user-friendly product experiences to scalable backend architecture.",
+   "Developing your engineering skills through feedback, coaching and mentorship."
+  ],
+  "enriched": false,
+  "id": "5f9b436eebab38cd",
+  "content_hash": "a80011ae004a83c5",
+  "first_seen": "2026-12-16T14:58:20+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
+  "is_open": true
+ },
+ "a473ec0c572a863f": {
+  "source": "jobtech",
+  "source_id": "31861428",
+  "company": "WeeDoo Works AB",
+  "title": "Praktik inom löneadministratör med möjlighet till anställning",
+  "url": "https://weedoo.nu/lediga-jobb/loneadministrator-praktik-med-mojlighet-till-anstallning-65b1580325",
+  "description": "Vill du vara med från början och bygga något som kan bli stort?\nWeeDoo Works AB söker en driven och noggrann praktikant inom löneadministration för sex månaders praktik med möjlighet till anställning.\nHos oss arbetar du med lönehantering, fakturering och ekonomiadministration samtidigt som du är med och bygger upp en av företagets viktigaste funktioner.\nOm WeeDoo\nWeeDoo är ett nystartat tjänste- och bemanningsföretag med stora ambitioner. Vi hjälper företag och privatpersoner att få jobbet gjort genom att matcha rätt person med rätt uppdrag vid rätt tillfälle.\nMed moderna digitala lösningar, effektiva arbetsprocesser och fokus på människor bygger vi en verksamhet för nationell och internationell tillväxt.\nOm rollen\nDu arbetar nära företagsledningen och utvecklar under handledning dina kunskaper inom hela den administrativa processen. Du får möjlighet att påverka arbetssätt, utveckla rutiner och skapa effektiva och skalbara lösningar.\nLöneadministration\nSamla in, granska och registrera löneunderlag och tidrapporter.\nMedverka vid löneberedning, löneutbetalningar och avstämningar.\nHantera underlag för frånvaro, semester, sjuklön och föräldraledighet.\nMedverka vid rapportering till myndigheter, försäkrings- och pensionsbolag.\nBesvara lönefrågor från medarbetare och arbetsledning.\nSäkerställa att lagar, avtal och interna riktlinjer följs.\nUtveckla och dokumentera administrativa rutiner.\nBidra till digitalisering, automatisering och integration mellan verksamhetssystem, tidrapportering, lönehantering och fakturering.\n\n\n\nFakturering och ekonomiadministration\nSammanställa och kvalitetssäkra faktureringsunderlag.\nFakturera företag och privatpersoner.\nKontrollera priser, arbetade timmar och tillägg.\nHantera underlag för ROT- och RUT-avdrag.\nFölja upp betalningar och hantera betalningspåminnelser.\nHantera fakturafrågor, korrigeringar och kreditfakturor.\nStämma av utförda uppdrag mot löneunderlag och fakturering.\nMedverka vid ekonomisk uppföljning och lönsamhetsanalyser.\n\nArbetsuppgifter och ansvar utvecklas successivt i takt med din kompetens och verksamhetens tillväxt.\nVem söker vi?\nDu har en relevant utbildning inom löneadministration och vill omsätta dina kunskaper i praktiken. Du uppskattar ordning, struktur, siffror och korta beslutsvägar. Du förstår vikten av rätt lön i rätt tid och vill förebygga problem genom att förstå deras orsaker.\nVi söker dig som har:\nEftergymnasial utbildning inom löneadministration, exempelvis YH eller motsvarande.\nGrundläggande kunskaper inom svensk lönehantering, arbetsrätt, semesterlagstiftning och kollektivavtal.\nGoda kunskaper i Excel eller motsvarande.\nGod systemvana och intresse för digitala arbetsverktyg.\nMycket goda kunskaper i svenska, i tal och skrift.\n\n\n\nMeriterande:\nTidigare arbetslivserfarenhet inom löneadministration.\nErfarenhet av Fortnox, Visma, Hogia eller motsvarande.\nKunskaper inom ekonomi, bokföring, fakturering och kundreskontra.\nErfarenhet av timbaserade anställningar och varierande arbetstider.\nErfarenhet från bemannings- eller tjänstesektorn.\nGoda kunskaper i engelska.\n\n\n\nDina personliga egenskaper\nDu är noggrann, ansvarstagande, initiativrik, strukturerad, lösningsorienterad och nyfiken. Du hanterar känslig information med integritet och diskretion.\nVi värdesätter sunt förnuft, prestigelöshet och förmågan att gå från tanke till handling. Du behöver inte kunna allt från början. Det viktiga är din kunskapsgrund, inställning och vilja att utvecklas.\nDet här erbjuder vi\nPraktisk erfarenhet av hela löneprocessen, fakturering och ekonomiadministration.\nNära samarbete med företagets grundare och ledning.\nMöjlighet att bygga administrativa rutiner från grunden.\nInsyn i hur ett företag etableras, drivs och utvecklas.\nEn modern, digital arbetsmiljö med korta beslutsvägar och utrymme för egna idéer.\nSuccessivt utökat ansvar.\nMöjlighet till anställning och att utvecklas till en nyckelperson inom företagets löne- och ekonomiadministration.\n\nVår ambition är att praktiken ska övergå i en anställning för rätt person, förutsatt att verksamhetens utveckling medger det.\nAnsökan\nAnsök via formuläret i anslutning till annonsen på www.weedoo.nu. Bifoga ditt CV och ett kort personligt brev där du berättar vem du är, vad du vill utvecklas inom och varför du vill bli en del av WeeDoo.\nVi tar endast emot ansökningar via vårt ansökningsformulär. Ansökningar via e-post behandlas inte.\nIntervjuer sker löpande och praktikplatsen kan tillsättas innan ansökningstidens slut.\n\n\nVälkommen med din ansökan!\nWeeDoo Works AB\nwww.weedoo.nu\n\n\nFÅR JOBBET GJORT.",
+  "posted_at": "2026-12-16T15:52:20+00:00",
+  "deadline": "2027-02-26T23:59:59+00:00",
+  "pay": null,
+  "industry": "",
+  "company_slug": "5596114149",
+  "city": "Sollentuna",
+  "country": "SE",
+  "type": "Internship",
+  "mode": "On-site",
+  "level": "B",
+  "min_year": 2,
+  "langs": [
+   "English",
+   "Swedish"
+  ],
+  "skills": [
+   "Excel modelling"
+  ],
+  "fields": [
+   "Economics & Business"
+  ],
+  "about": "",
+  "bullets": [],
+  "enriched": false,
+  "id": "a473ec0c572a863f",
+  "content_hash": "535f8e6c69a9bd59",
+  "first_seen": "2026-12-16T14:58:20+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
+  "is_open": true
+ },
+ "e3cd7b7d6f365a90": {
+  "source": "jobtech",
+  "source_id": "31829884",
+  "company": "Capima AB",
+  "title": "Trainee / Junior rådgivare till Finansbranschen ",
+  "url": "https://arbetsformedlingen.se/platsbanken/annonser/31829884",
+  "description": "Vill du göra karriär inom finansbranschen och utvecklas till en framgångsrik finansiell rådgivare? Capima expanderar och söker nu en trainee/junior rådgivare med ett brinnande intresse för finansmarknaden, en stark drivkraft och ambitionen att nå högt uppsatta mål.\nEn perfekt start på karriären, eller nästa steg för dig som vill utvecklas både professionellt och personligt inom ett modernt och växande bolag i finansbranschen.\nOm Capima\nCapima AB har sedan 2018 etablerat en stark position på Göteborgsmarknaden. Vår ambition är att modernisera och förbättra upplevelsen av personlig och behovsanpassad finansiell rådgivning. Vi kombinerar hög kompetens med ett starkt kundfokus och arbetar långsiktigt för att skapa verkligt värde för våra kunder.\nUnder hösten 2026 blev Capima utsett till ett rekommenderat företag av Reco.se – ett kvitto på vårt långsiktiga arbete med kundnöjdhet, kvalitet och förtroende.\nCapima är anknutet ombud till Alpcot AB – ett innovativt värdepappersbolag som erbjuder en bred och unik plattform för fristående finansiell rådgivning. Det ger oss stor frihet att välja förvaltare och investeringslösningar utifrån våra kunders individuella behov och förutsättningar.\nVi är även medlemmar i Svenska försäkringsförmedlares förening (SFM) och ingår i förmedlarorganisationen Tydliga, vilket gör att vi kan erbjuda konkurrenskraftiga lösningar inom försäkring och pension.\nOm rollen\nVi söker dig som befinner dig i början av din karriär och har ambitionen att utvecklas till en kvalificerad finansiell rådgivare med inriktning mot sparande, investeringar, kapitalplaceringar och pensioner.\nHos oss får du möjlighet att lära dig yrket från grunden och utvecklas tillsammans med erfarna rådgivare. Genom intern utbildning, praktisk erfarenhet och kontinuerlig handledning skapar vi rätt förutsättningar för dig att på sikt självständigt bedriva finansiell rådgivning och utveckla din egen kundbas.\nVem söker vi?\nVi söker dig som är ambitiös, målinriktad och har en stark vilja att lyckas. Du är social, förtroendeingivande och har lätt för att skapa nya kontakter och bygga långsiktiga relationer.\nVi söker dig som har:\nEftergymnasial utbildning inom ekonomi eller annan relevant utbildning inom ekonomi och försäljning.\n\n\nEtt genuint intresse för finansmarknaden, sparande och investeringar.\n\n\nEn tävlingsinriktad och resultatorienterad personlighet.\n\n\nGod kommunikativ och retorisk förmåga.\n\n\nEtt starkt eget driv, disciplin och uthållighet.\n\n\nEn vilja att ständigt utvecklas och tillgodogöra dig nya kunskaper.\n\n\nFlytande svenska i tal och skrift.\n\nVi ser gärna att du har ett naturligt intresse för siffror, god analytisk förmåga och är snabb och säker på att räkna.\nTidigare arbetslivserfarenhet inom försäljning, kundservice, bank eller finans är meriterande, men inget krav.\nDu behöver inte vara licensierad sedan tidigare. Det viktigaste för oss är din inställning, ambition och vilja att utvecklas.\nDin utveckling hos Capima\nUnder din anställning kommer du att genomgå ett strukturerat utbildnings- och utvecklingsprogram med målsättningen att bli fullt licensierad finansiell rådgivare.\nUtbildningen kombinerar teori och praktik och omfattar successivt samtliga av våra huvudsakliga affärsområden.\nDin utvecklingsresa omfattar:\nAssistera våra rådgivare genom kundbearbetning och bokning av kundmöten.\n\n\nNärvara vid kundmöten och kundseminarier.\n\n\nIntern utbildning inom finansmarknaden, investeringar, portföljförvaltning, pension och försäkring.\n\n\nUtbildning inom kundbemötande, affärsutveckling och rådgivningsprocessen.\n\n\nFörberedelser inför licensiering via SwedSec och InsureSec.\n\n\nSuccessiv övergång till självständig finansiell rådgivning efter genomförd licensiering och erforderliga godkännanden.\n\n\nUppbyggnad och utveckling av din egen kundbas.\n\nVår ambition är att investera långsiktigt i rätt person och ge dig de verktyg, kunskaper och förutsättningar som krävs för en framgångsrik karriär som finansiell rådgivare.\nVi erbjuder\nEn tydlig karriärväg från trainee till licensierad finansiell rådgivare.\n\n\nIntern utbildning och stöd genom hela licensieringsprocessen.\n\n\nPersonlig handledning av erfarna finansiella rådgivare.\n\n\nAttraktiva utvecklings- och ersättningsmöjligheter.\n\n\nEn entreprenörsdriven arbetsmiljö med korta beslutsvägar och stark laganda.\n\n\nMöjlighet att på sikt utveckla din egen affär och påverka din egen karriär.\n\n\nEtt modernt kontor i centrala Göteborg.\n\nAnställningsvillkor\nOmfattning: Heltid\nErsättning: Grundlön + prestationsbaserad ersättning\nPlacering: Centrala Göteborg\nTillträde: Under våren 2027\nAnsökan\nÄr du en ambitiös och driven person som vill utvecklas i en miljö där kompetens, affärsmässighet och kundens bästa står i centrum? Då vill vi gärna komma i kontakt med dig.\nSkicka in din ansökan innehållande CV och personligt brev till info@capima.se redan idag. Urval och intervjuer sker löpande.\nFör mer information om tjänsten, besök vår hemsida www.capima.se.\nTjänsten avses att tillsättas under våren 2027.\nVarmt välkommen med din ansökan till Capima!",
+  "posted_at": "2026-12-08T17:32:10+00:00",
+  "deadline": "2027-01-29T23:59:59+00:00",
+  "pay": null,
+  "industry": "",
+  "company_slug": "5591556955",
+  "city": "Göteborg",
+  "country": "SE",
+  "type": "Graduate",
+  "mode": "On-site",
+  "level": "B",
+  "min_year": 3,
+  "langs": [
+   "English",
+   "Swedish"
+  ],
+  "skills": [],
+  "fields": [
+   "Economics & Business"
+  ],
+  "about": "",
+  "bullets": [],
+  "enriched": false,
+  "id": "e3cd7b7d6f365a90",
+  "content_hash": "bcc3b1e4255fa8bb",
+  "first_seen": "2026-12-16T14:58:20+00:00",
+  "last_seen": "2026-12-16T14:58:20+00:00",
   "is_open": true
  }
 }
